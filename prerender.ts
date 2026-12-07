@@ -56,7 +56,11 @@ interface ExtraPage {
     h1: "História e Compromisso da SUNCELL",
     nome: "Curitiba",
     faq: [
-      { q: "Qual o diferencial da SUNCELL?", a: "Nossos pilares são a honestidade, diagnóstico gratuito real, garantia total de 90 dias e peças de alta performance." }
+      { q: "Onde ficam as lojas da SUNCELL?", a: "Temos duas unidades físicas dentro do Mercado Goes, em Curitiba: no Guaíra (Rua Maria Moscardi Fanini, 261) e no Alto Boqueirão (R. Pastor Antônio Polito, 1805). Ambas contam com estacionamento gratuito e segurança privada." },
+      { q: "O diagnóstico é gratuito?", a: "Sim. Na SUNCELL, o diagnóstico e o orçamento são 100% gratuitos e sem compromisso nas duas unidades." },
+      { q: "Quanto tempo demora o conserto do celular?", a: "A maior parte dos consertos comuns, como troca de tela e troca de bateria, é feita de forma expressa em menos de 1 hora. A maioria dos serviços fica pronta no mesmo dia." },
+      { q: "Os serviços têm garantia?", a: "Sim. Todos os nossos serviços acompanham termo de garantia real de 90 dias (3 meses)." },
+      { q: "Preciso agendar horário?", a: "Não é necessário agendamento. Basta ir a uma de nossas duas unidades no Mercado Goes, no Guaíra ou no Alto Boqueirão." }
     ]
   },
   {
@@ -433,6 +437,134 @@ async function runPrerender() {
   console.log(`✅ Pre-rendering de todas as rotas estáticas (${paginas.length + paginasExtras.length}) finalizado com sucesso!`);
 
   // ==========================================
+  // 3c. PRE-RENDER DO BLOG (hub + artigos)
+  // O blog existe em React mas não era pré-renderizado:
+  // /blog e /blog/:slug serviam o shell da home. Aqui geramos
+  // dist/blog/index.html e dist/blog/<slug>/index.html com
+  // title, description, canonical, og e JSON-LD próprios.
+  // ==========================================
+  console.log(`📋 Pre-renderizando o blog (${BLOG_POSTS.length + 1} páginas).`);
+  const blogPages: {
+    routePath: string;
+    title: string;
+    description: string;
+    ogImage: string;
+    article?: (typeof BLOG_POSTS)[number];
+  }[] = [
+    {
+      routePath: "/blog",
+      title: "Blog SUNCELL | Dicas, Preços e Guias de Conserto de Celular em Curitiba",
+      description: "Artigos, tutoriais, estimativas de preços e guias de emergência para conserto de iPhone, Samsung, Xiaomi, Motorola e Notebooks em Curitiba.",
+      ogImage: LOJAS[0].foto,
+    },
+    ...BLOG_POSTS.map((b) => ({
+      routePath: `/blog/${b.slug}`,
+      title: `${b.titulo} | Blog SUNCELL Curitiba`,
+      description: b.resumo,
+      ogImage: b.imagem.startsWith("http") ? b.imagem : `${APP_URL}${b.imagem}`,
+      article: b,
+    })),
+  ];
+
+  for (const bp of blogPages) {
+    const targetDir = path.join(DIST_DIR, ...bp.routePath.split("/").filter(Boolean));
+    const targetFile = path.join(targetDir, "index.html");
+    fs.mkdirSync(targetDir, { recursive: true });
+
+    let html = template;
+    html = html.replace(
+      /<title>(.*?)<\/title>/i,
+      `<title>${bp.title}</title>`
+    );
+
+    const canonicalUrl = `${APP_URL}${bp.routePath}`;
+    const headInjections = `
+    <!-- Metadados de SEO do Blog Injetados por Prerender -->
+    <meta name="description" content="${bp.description}" />
+    <link rel="canonical" href="${canonicalUrl}" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="geo.region" content="BR-PR" />
+    <meta name="geo.placename" content="Curitiba" />
+    <meta name="geo.position" content="-25.4284;-49.2733" />
+    <meta name="ICBM" content="-25.4284, -49.2733" />
+    <meta property="og:type" content="${bp.article ? "article" : "website"}" />
+    <meta property="og:title" content="${bp.title}" />
+    <meta property="og:description" content="${bp.description}" />
+    <meta property="og:url" content="${canonicalUrl}" />
+    <meta property="og:site_name" content="SUNCELL Assistência Técnica" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:image" content="${bp.ogImage}" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="${bp.title}" />
+    <meta name="twitter:description" content="${bp.description}" />
+    <meta name="twitter:image" content="${bp.ogImage}" />
+    `;
+
+    const schemas: object[] = [];
+    LOJAS.forEach((loja) => {
+      schemas.push({
+        "@context": "https://schema.org",
+        "@type": "MobilePhoneRepair",
+        "@id": `${APP_URL}/#loja-${loja.id}`,
+        "name": `SUNCELL Assistência Técnica - Unidade ${loja.id === "guaira" ? "Guaíra" : "Alto Boqueirão"}`,
+        "image": loja.foto,
+        "priceRange": "$$",
+        "telephone": loja.id === "guaira" ? "+5541999176640" : "+5541997501961",
+        "url": APP_URL,
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": loja.id === "guaira"
+            ? "Rua Maria Moscardi Fanini, 261, Dentro do Mercado Goes"
+            : "R. Pastor Antônio Polito, 1805, Dentro do Mercado Goes",
+          "addressLocality": "Curitiba",
+          "addressRegion": "PR",
+          "postalCode": loja.id === "guaira" ? "80220-450" : "81770-260",
+          "addressCountry": "BR"
+        }
+      });
+    });
+
+    if (bp.article) {
+      schemas.push({
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": bp.article.titulo,
+        "description": bp.article.resumo,
+        "image": bp.ogImage,
+        "author": { "@type": "Organization", "name": "SUNCELL Assistência Técnica", "url": APP_URL },
+        "publisher": { "@type": "Organization", "name": "SUNCELL Assistência Técnica", "url": APP_URL },
+        "datePublished": bp.article.data,
+        "mainEntityOfPage": canonicalUrl
+      });
+      if (bp.article.faqs && bp.article.faqs.length > 0) {
+        schemas.push({
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": bp.article.faqs.map(item => ({
+            "@type": "Question",
+            "name": item.q,
+            "acceptedAnswer": { "@type": "Answer", "text": item.a }
+          }))
+        });
+      }
+    } else {
+      schemas.push({
+        "@context": "https://schema.org",
+        "@type": "Blog",
+        "name": "Blog SUNCELL",
+        "url": canonicalUrl,
+        "description": bp.description
+      });
+    }
+
+    const schemaScripts = schemas.map(schema => `
+    <script type="application/ld+json">${JSON.stringify(schema)}</script>`).join("");
+
+    html = html.replace("</head>", `${headInjections}${schemaScripts}\n</head>`);
+    fs.writeFileSync(targetFile, html, "utf-8");
+  }
+
+  // ==========================================
   // 4. GERAR SITEMAP.XML (DINAMICAMENTE)
   // ==========================================
   console.log("🚀 Gerando sitemap.xml...");
@@ -503,6 +635,7 @@ async function runPrerender() {
   <!-- Quem Somos -->
   <url>
     <loc>${APP_URL}/quem-somos</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -549,13 +682,20 @@ async function runPrerender() {
   // Blog Hub e Artigos
   sitemapXml += `  <url>
     <loc>${APP_URL}/blog</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>\n`;
 
+  // lastmod só nos artigos novos desta leva (2026-12-06)
+  const BLOG_NOVOS_2026_12_06 = new Set([
+    "celular-nao-carrega-conector-de-carga-curitiba",
+    "bateria-de-celular-viciada-quando-trocar-curitiba",
+  ]);
   BLOG_POSTS.forEach((b) => {
+    const lastmod = BLOG_NOVOS_2026_12_06.has(b.slug) ? `\n    <lastmod>2026-12-06</lastmod>` : "";
     sitemapXml += `  <url>
-    <loc>${APP_URL}/blog/${b.slug}</loc>
+    <loc>${APP_URL}/blog/${b.slug}</loc>${lastmod}
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>\n`;
@@ -580,10 +720,11 @@ Sitemap: ${APP_URL}/sitemap.xml
 `;
 
   const locals = paginas.filter(p => p.type === 'bairro' || p.type === 'cidade');
-  const summary = `# SUNCELL Assistência Técnica\n\nSite: ${APP_URL}\nIdioma: pt-BR\n\nDuas unidades físicas em Curitiba, dentro do Mercado Goes. As páginas de bairros e cidades orientam o deslocamento até essas lojas; não representam filiais adicionais. Valores, horários, peças e prazos devem ser confirmados com a unidade. Diagnóstico gratuito informado pela empresa. Nenhuma garantia de resultado de reparo, recuperação de dados ou posição em buscadores.\n\n${LOJAS.map(l => `## ${l.nome}\n${l.endereco}\nTelefone e WhatsApp: ${l.telefone}\n${l.linkWhats}`).join('\n\n')}\n\n## Diretório local\n${locals.map(p => `- [${p.nome}](${APP_URL}${rotaDe(p)}): ${p.description}`).join('\n')}\n`;
+  const summary = `# SUNCELL Assistência Técnica\n\nSite: ${APP_URL}\nIdioma: pt-BR\n\nDuas unidades físicas em Curitiba, dentro do Mercado Goes. As páginas de bairros e cidades orientam o deslocamento até essas lojas; não representam filiais adicionais. Valores, horários, peças e prazos devem ser confirmados com a unidade. Diagnóstico gratuito informado pela empresa. Nenhuma garantia de resultado de reparo, recuperação de dados ou posição em buscadores.\n\n${LOJAS.map(l => `## ${l.nome}\n${l.endereco}\nTelefone e WhatsApp: ${l.telefone}\n${l.linkWhats}`).join('\n\n')}\n\n## Diretório local\n${locals.map(p => `- [${p.nome}](${APP_URL}${rotaDe(p)}): ${p.description}`).join('\n')}\n\n## Blog\n${BLOG_POSTS.map(b => `- [${b.titulo}](${APP_URL}/blog/${b.slug}): ${b.resumo}`).join('\n')}\n`;
   for (const dir of [PUBLIC_DIR, DIST_DIR]) {
     fs.writeFileSync(path.join(dir, 'llms.txt'), summary);
-    fs.writeFileSync(path.join(dir, 'llms-full.txt'), summary + '\n\n' + locals.map(p => `## ${p.h1}\n${APP_URL}${rotaDe(p)}\n${p.intro}\n${p.faq.map(f => `${f.q}\n${f.a}`).join('\n\n')}`).join('\n\n'));
+    const blogFull = BLOG_POSTS.map(b => `## ${b.titulo}\n${APP_URL}/blog/${b.slug}\n${b.resumo}\n${b.faqs.map(f => `${f.q}\n${f.a}`).join('\n\n')}`).join('\n\n');
+    fs.writeFileSync(path.join(dir, 'llms-full.txt'), summary + '\n\n' + locals.map(p => `## ${p.h1}\n${APP_URL}${rotaDe(p)}\n${p.intro}\n${p.faq.map(f => `${f.q}\n${f.a}`).join('\n\n')}`).join('\n\n') + '\n\n## Blog\n' + blogFull);
   }
 
   fs.writeFileSync(path.join(PUBLIC_DIR, "robots.txt"), robotsTxt, "utf-8");

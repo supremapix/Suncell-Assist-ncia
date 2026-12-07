@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1E24"/>
+      <stop offset="100%" stop-color="#0D0D0D"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF9E00"/>
+      <stop offset="50%" stop-color="#FF6B00"/>
+      <stop offset="100%" stop-color="#E05300"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="38%" r="55%">
+      <stop offset="0%" stop-color="#FF6B00" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FF6B00" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="1200" height="900" fill="url(#bg)"/>
+  <circle cx="600" cy="340" r="330" fill="url(#glow)"/>
+  <rect x="40" y="36" width="212" height="40" rx="20" fill="#FFFFFF" fill-opacity="0.12"/>
+  <text x="146" y="63" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#FFFFFF" fill-opacity="0.85">Imagem ilustrativa</text>
+  <!-- Telefone com cabo de carga -->
+  <g transform="translate(600, 400)">
+    <rect x="-130" y="-230" width="260" height="460" rx="42" fill="#1E1E24" stroke="#E5E7EB" stroke-width="5"/>
+    <rect x="-104" y="-204" width="208" height="408" rx="28" fill="#0D0D0D"/>
+    <rect x="-40" y="-212" width="80" height="9" rx="4.5" fill="#374151"/>
+    <polygon points="18,-118 -52,-8 -12,-8 -28,92 52,-22 8,-22 24,-118" fill="url(#sun)"/>
+    <circle cx="0" cy="150" r="52" fill="none" stroke="#FF6B00" stroke-width="3" stroke-dasharray="10 10" opacity="0.55"/>
+    <text x="0" y="162" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="bold" fill="#FF6B00">?</text>
+    <rect x="-14" y="228" width="28" height="58" rx="8" fill="#F5F5F7"/>
+    <rect x="-34" y="284" width="68" height="120" rx="10" fill="none" stroke="#F5F5F7" stroke-width="10"/>
+  </g>
+  <text x="600" y="700" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="bold" fill="#FFFFFF">Celular não carrega?</text>
+  <text x="600" y="748" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#FF9E00">Conector de carga com mau contato — causas e solução em Curitiba</text>
+
+  <!-- ============ RODAPÉ (telefone + logo + endereço) ============ -->
+  <rect x="0" y="770" width="1200" height="130" fill="#FFFFFF"/>
+  <rect x="0" y="770" width="1200" height="6" fill="#FF6B00"/>
+  <g transform="translate(48, 794)">
+    <rect x="0" y="0" width="72" height="72" rx="16" fill="#0D0D0D"/>
+    <polygon points="36,14 55,25 55,47 36,58 17,47 17,25" fill="#FF6B00"/>
+    <circle cx="36" cy="36" r="10" fill="#FFFFFF"/>
+    <circle cx="36" cy="36" r="5" fill="#FF6B00"/>
+  </g>
+  <text x="140" y="842" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="bold" fill="#0D0D0D">SUNCELL</text>
+  <text x="140" y="876" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#555555">Assistência Técnica de Celular em Curitiba</text>
+  <text x="1152" y="836" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="bold" fill="#0D0D0D">(41) 99917-6640  •  (41) 99750-1961</text>
+  <text x="1152" y="872" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#555555">Mercado Goes — Guaíra: Rua Maria Moscardi Fanini, 261 • Alto Boqueirão: R. Pastor Antônio Polito, 1805</text>
+</svg>

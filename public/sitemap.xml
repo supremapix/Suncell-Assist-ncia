@@ -63,6 +63,7 @@
   <!-- Quem Somos -->
   <url>
     <loc>https://www.suncellassistencia.com.br/quem-somos</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -851,6 +852,7 @@
   </url>
   <url>
     <loc>https://www.suncellassistencia.com.br/blog</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -876,6 +878,18 @@
   </url>
   <url>
     <loc>https://www.suncellassistencia.com.br/blog/diferenca-entre-tela-oled-amoled-lcd-incell</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.suncellassistencia.com.br/blog/celular-nao-carrega-conector-de-carga-curitiba</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.suncellassistencia.com.br/blog/bateria-de-celular-viciada-quando-trocar-curitiba</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>

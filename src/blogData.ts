@@ -14,6 +14,108 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "celular-nao-carrega-conector-de-carga-curitiba",
+    titulo: "Celular Não Carrega? Conector de Carga com Mau Contato — Causas e Solução em Curitiba",
+    resumo: "Seu celular só carrega em uma posição ou não reconhece o carregador? Entenda os sinais de conector de carga com defeito, o que testar em casa e como a SUNCELL resolve com diagnóstico gratuito em Curitiba.",
+    categoria: "Guia de Emergência",
+    data: "2026-12-06",
+    tempoLeitura: "6 min de leitura",
+    autor: "Equipe Técnica SUNCELL",
+    imagem: "/assets/blog/celular-nao-carrega-conector-de-carga-curitiba.svg",
+    tags: ["Conector de Carga", "Celular Não Carrega", "Curitiba", "iPhone", "Samsung"],
+    conteudoHtml: `
+      <h2>Sinais de que o conector de carga está com defeito</h2>
+      <p>Quando o celular não carrega, o culpado nem sempre é a bateria ou o carregador. O conector de carga — a entrada onde você encaixa o cabo — é uma das peças que mais sofrem desgaste no dia a dia. Fique atento a estes sinais:</p>
+      <ul>
+        <li><strong>O celular só carrega em uma posição:</strong> você precisa "ajeitar" o cabo ou segurar o aparelho de um jeito específico para a carga começar.</li>
+        <li><strong>Carregamento intermitente:</strong> o ícone de carregamento aparece e some sozinho, sem você tocar no cabo.</li>
+        <li><strong>O aparelho não reconhece o carregador:</strong> nenhum cabo funciona, mesmo os que carregam outros celulares normalmente.</li>
+        <li><strong>Folga na entrada:</strong> o plugue fica bambo dentro da porta USB-C ou Lightning.</li>
+        <li><strong>Sujeira visível na porta:</strong> poeira e fiapos acumulados dentro do conector atrapalham o contato.</li>
+      </ul>
+
+      <h2>O que testar antes de levar o celular para o conserto</h2>
+      <p>Antes de sair de casa, faça estes testes simples — eles ajudam a confirmar se o problema está no aparelho:</p>
+      <ol>
+        <li><strong>Teste outro cabo e outro carregador</strong> que você saiba que funcionam em outro celular.</li>
+        <li><strong>Reinicie o aparelho</strong> e tente carregar novamente.</li>
+        <li><strong>Confira se há sujeira aparente</strong> na entrada do carregador. Se houver fiapos, não use objetos de metal para retirar — leve o aparelho para uma avaliação.</li>
+        <li><strong>Não force o cabo</strong> dentro da entrada: forçar pode entortar os pinos do conector e piorar o defeito.</li>
+      </ol>
+
+      <h2>O que nunca fazer quando o celular não carrega</h2>
+      <ul>
+        <li>Não use carregador com o fio danificado ou desencapado.</li>
+        <li>Não tente abrir o aparelho em casa para "apertar" o conector.</li>
+        <li>Não conecte o celular molhado no carregador.</li>
+        <li>Não continue usando um cabo que esquenta ou cheira a queimado.</li>
+      </ul>
+
+      <h2>Conector, bateria ou placa: como a SUNCELL descobre?</h2>
+      <p>Na SUNCELL Assistência Técnica, o diagnóstico é 100% gratuito e sem compromisso. Nossos técnicos testam as correntes elétricas, os barramentos de carga e as tensões da bateria antes de apresentar a solução ideal — assim você só troca o que realmente precisa, sem trocar peças desnecessárias.</p>
+      <p>Se o defeito for só o conector, fazemos a substituição por um conector novo, com garantia de 90 dias. Se o problema for a bateria ou a placa, você recebe o orçamento completo antes de autorizar qualquer serviço.</p>
+
+      <h2>Como é a troca do conector na SUNCELL em Curitiba</h2>
+      <p>Leve o celular e o carregador que você costuma usar em uma de nossas duas unidades no Mercado Goes: no Guaíra ou no Alto Boqueirão. O atendimento é feito no mesmo dia na maioria dos casos, com pagamento em dinheiro, Pix ou parcelado nos principais cartões de crédito.</p>
+      <p>Todas as unidades contam com estacionamento gratuito e segurança privada, e você acompanha a avaliação do seu aparelho com os nossos técnicos.</p>
+    `,
+    faqs: [
+      { q: "Como sei se o problema é o conector ou o carregador?", a: "Teste outro cabo e outro carregador que você saiba que funcionam. Se o celular só carrega em uma posição ou não reconhece nenhum carregador, o defeito costuma estar no conector. Na SUNCELL o diagnóstico é gratuito e confirma na hora." },
+      { q: "Trocar o conector de carga apaga meus dados?", a: "Não. A troca do conector não mexe nos seus arquivos, fotos ou aplicativos. Mesmo assim, recomendamos manter o backup em dia." },
+      { q: "Quanto tempo demora a troca do conector?", a: "Na maioria dos modelos o serviço é feito no mesmo dia. O prazo exato é confirmado após o diagnóstico gratuito na loja." },
+      { q: "A troca do conector tem garantia?", a: "Sim. Todos os serviços da SUNCELL acompanham garantia real de 90 dias com termo." },
+      { q: "Preciso agendar horário para levar o celular?", a: "Não. Basta ir a uma de nossas duas unidades dentro do Mercado Goes, no Guaíra ou no Alto Boqueirão — não é necessário agendamento." }
+    ]
+  },
+  {
+    slug: "bateria-de-celular-viciada-quando-trocar-curitiba",
+    titulo: "Bateria de Celular Viciada: Sinais, Duração e Quando Trocar em Curitiba",
+    resumo: "Celular descarregando rápido, desligando com carga ou com a tampa levantada? Veja os sinais de bateria viciada, o que desgasta a bateria e quando vale a pena trocar na SUNCELL em Curitiba.",
+    categoria: "Análise e Dicas",
+    data: "2026-12-06",
+    tempoLeitura: "6 min de leitura",
+    autor: "Especialista em Baterias SUNCELL",
+    imagem: "/assets/blog/bateria-de-celular-viciada-quando-trocar-curitiba.svg",
+    tags: ["Bateria Viciada", "Troca de Bateria", "Curitiba", "iPhone", "Samsung"],
+    conteudoHtml: `
+      <h2>Sinais de que a bateria do celular está viciada</h2>
+      <p>A bateria é um componente consumível: com o tempo e os ciclos de carga, ela perde capacidade. Estes são os sinais mais comuns de que chegou a hora de trocar:</p>
+      <ul>
+        <li><strong>Descarrega rápido:</strong> a carga some mesmo com pouco uso, e o celular não dura o dia todo como antes.</li>
+        <li><strong>Desliga com carga:</strong> o aparelho apaga com 20% ou 30% de bateria restantes.</li>
+        <li><strong>Tampa traseira levantada:</strong> a bateria inchou e está empurrando a tampa — sinal de que a troca é urgente.</li>
+        <li><strong>Aparelho esquenta ao carregar:</strong> aquecimento fora do normal durante a carga pode indicar bateria degradada.</li>
+        <li><strong>Saúde da bateria abaixo de 80%:</strong> no iPhone, o próprio sistema mostra a saúde máxima da bateria em Ajustes. Abaixo de 80%, a Apple considera a bateria degradada.</li>
+      </ul>
+
+      <h2>O que desgasta a bateria mais rápido?</h2>
+      <ul>
+        <li><strong>Calor excessivo:</strong> deixar o celular no sol ou dentro do carro quente acelera o desgaste.</li>
+        <li><strong>Deixar descarregar até 0% com frequência:</strong> descargas completas repetidas encurtam a vida útil.</li>
+        <li><strong>Carregadores de má qualidade:</strong> carregadores sem certificação podem fornecer tensão instável.</li>
+        <li><strong>Uso intenso:</strong> jogos e vídeos por muitas horas ao dia completam mais ciclos de carga em menos tempo.</li>
+      </ul>
+
+      <h2>Quando vale a pena trocar a bateria em vez de trocar de celular?</h2>
+      <p>Se o seu aparelho atende bem no dia a dia — câmera, aplicativos e velocidade estão bons — e o único problema é a autonomia, trocar a bateria devolve o celular para o uso normal por uma fração do valor de um aparelho novo. Com bateria nova e garantia de 90 dias, o celular volta a durar o dia todo.</p>
+      <p>Vale a pena avaliar a troca quando o aparelho ainda recebe atualizações, não trava e a única reclamação é a bateria acabando rápido.</p>
+
+      <h2>Como é a troca de bateria na SUNCELL em Curitiba</h2>
+      <p>Na SUNCELL, o diagnóstico é 100% gratuito: testamos a saúde e as tensões da bateria antes de indicar a troca. Trabalhamos com baterias de alta duração para iPhone, Samsung, Xiaomi e Motorola, com garantia real de 90 dias.</p>
+      <p>Para a maioria dos modelos, a troca fica pronta no mesmo dia, geralmente em 1 a 2 horas. O pagamento pode ser feito em dinheiro, Pix ou parcelado nos principais cartões de crédito.</p>
+
+      <h2>Onde trocar a bateria do celular em Curitiba?</h2>
+      <p>Leve o seu celular em uma de nossas duas unidades dentro do Mercado Goes: no Guaíra (Rua Maria Moscardi Fanini, 261) ou no Alto Boqueirão (R. Pastor Antônio Polito, 1805). Ambas contam com estacionamento gratuito e segurança privada, e não é necessário agendamento.</p>
+    `,
+    faqs: [
+      { q: "Como sei que a bateria está viciada?", a: "Os sinais são: descarga rápida, desligamento com carga restante, tampa traseira levantada e aquecimento ao carregar. No iPhone, a saúde da bateria abaixo de 80% indica degradação. Na SUNCELL o diagnóstico é gratuito e confirma na hora." },
+      { q: "A troca de bateria apaga meus dados ou fotos?", a: "Não. A troca de bateria não apaga arquivos, fotos ou aplicativos. Mesmo assim, mantenha o backup em dia." },
+      { q: "Quanto tempo demora a troca da bateria?", a: "Para a maioria dos modelos, a troca fica pronta no mesmo dia, geralmente em 1 a 2 horas." },
+      { q: "A bateria nova tem garantia?", a: "Sim. Todos os serviços da SUNCELL, incluindo a troca de bateria, acompanham garantia real de 90 dias com termo." },
+      { q: "Bateria inchada é perigoso?", a: "Sim. Se a tampa traseira levantou ou a bateria inchou, pare de usar e de carregar o aparelho e leve para avaliação o quanto antes. Não tente furar, apertar ou abrir a bateria." }
+    ]
+  },
+  {
     slug: "quanto-custa-trocar-tela-de-celular-curitiba",
     titulo: "Quanto Custa Trocar a Tela de Celular em Curitiba? Guia Atualizado 2025/2026",
     resumo: "Descubra os valores médios para troca de tela de iPhone, Samsung, Xiaomi e Motorola nas assistências técnicas de Curitiba. Saiba a diferença entre tela original, OLED e paralela.",

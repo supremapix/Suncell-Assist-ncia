@@ -3,8 +3,17 @@ import { Link } from "react-router-dom";
 import { ArrowLeft, ShieldCheck, Heart, Award, MapPin, Phone } from "lucide-react";
 import { getWhatsAppLink } from "./SuncellInteractionWidgets";
 import EnhancedSEO from "./EnhancedSEO";
+import FAQAccordion from "./FAQAccordion";
 import { LOJAS } from "../siteData";
 import { openStoreDetailsModal } from "./StoreModal";
+
+const FAQ_QUEM_SOMOS = [
+  { q: "Onde ficam as lojas da SUNCELL?", a: "Temos duas unidades físicas dentro do Mercado Goes, em Curitiba: no Guaíra (Rua Maria Moscardi Fanini, 261) e no Alto Boqueirão (R. Pastor Antônio Polito, 1805). Ambas contam com estacionamento gratuito e segurança privada." },
+  { q: "O diagnóstico é gratuito?", a: "Sim. Na SUNCELL, o diagnóstico e o orçamento são 100% gratuitos e sem compromisso nas duas unidades." },
+  { q: "Quanto tempo demora o conserto do celular?", a: "A maior parte dos consertos comuns, como troca de tela e troca de bateria, é feita de forma expressa em menos de 1 hora. A maioria dos serviços fica pronta no mesmo dia." },
+  { q: "Os serviços têm garantia?", a: "Sim. Todos os nossos serviços acompanham termo de garantia real de 90 dias (3 meses)." },
+  { q: "Preciso agendar horário?", a: "Não é necessário agendamento. Basta ir a uma de nossas duas unidades no Mercado Goes, no Guaíra ou no Alto Boqueirão." }
+];
 
 export default function QuemSomos() {
   const pageSEO = {
@@ -153,6 +162,14 @@ export default function QuemSomos() {
                 </div>
               ))}
             </div>
+          </div>
+
+          {/* Perguntas Frequentes */}
+          <div className="bg-white border border-gray-100 rounded-3xl p-6 sm:p-10 shadow-sm mt-12">
+            <h2 className="font-display font-bold text-2xl text-[#0D0D0D] mb-6 text-center">
+              Perguntas Frequentes sobre a SUNCELL
+            </h2>
+            <FAQAccordion items={FAQ_QUEM_SOMOS} />
           </div>
 
         </div>
