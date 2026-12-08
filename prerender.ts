@@ -249,7 +249,7 @@ async function runPrerender() {
         "name": `SUNCELL Assistência Técnica - Unidade ${loja.id === "guaira" ? "Guaíra" : "Alto Boqueirão"}`,
         "image": loja.foto,
         "priceRange": "$$",
-        "telephone": "+5541999176640",
+        "telephone": loja.id === "guaira" ? "+5541999176640" : "+5541997501961",
         "url": APP_URL,
         "address": {
           "@type": "PostalAddress",
@@ -370,7 +370,7 @@ async function runPrerender() {
         "name": `SUNCELL Assistência Técnica - Unidade ${loja.id === "guaira" ? "Guaíra" : "Alto Boqueirão"}`,
         "image": loja.foto,
         "priceRange": "$$",
-        "telephone": "+5541999176640",
+        "telephone": loja.id === "guaira" ? "+5541999176640" : "+5541997501961",
         "url": APP_URL,
         "address": {
           "@type": "PostalAddress",
@@ -564,6 +564,104 @@ async function runPrerender() {
     fs.writeFileSync(targetFile, html, "utf-8");
   }
 
+
+  // ==========================================
+  // 3d. PRE-RENDER DOS HUBS TEMÁTICOS (/hub/:slug)
+  // Os 12 hubs existiam em React mas não eram pré-renderizados:
+  // serviam o shell da home (título/canonical da home). Aqui geramos
+  // dist/hub/<slug>/index.html com title, description, canonical,
+  // og e JSON-LD (CollectionPage + FAQPage) próprios, a partir dos
+  // mesmos dados exibidos na página (hubData.ts).
+  // ==========================================
+  console.log(`📋 Pre-renderizando os hubs (${HUBS_DATA.length} páginas).`);
+  for (const hub of HUBS_DATA) {
+    const routePath = `/hub/${hub.slug}`;
+    const targetDir = path.join(DIST_DIR, ...routePath.split("/").filter(Boolean));
+    const targetFile = path.join(targetDir, "index.html");
+    fs.mkdirSync(targetDir, { recursive: true });
+
+    let html = template;
+    html = html.replace(
+      /<title>(.*?)<\/title>/i,
+      `<title>${hub.titulo}</title>`
+    );
+
+    const canonicalUrl = `${APP_URL}${routePath}`;
+    const headInjections = `
+    <!-- Metadados de SEO do Hub Injetados por Prerender -->
+    <meta name="description" content="${hub.descricaoSeo}" />
+    <link rel="canonical" href="${canonicalUrl}" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="geo.region" content="BR-PR" />
+    <meta name="geo.placename" content="Curitiba" />
+    <meta name="geo.position" content="-25.4284;-49.2733" />
+    <meta name="ICBM" content="-25.4284, -49.2733" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="${hub.titulo}" />
+    <meta property="og:description" content="${hub.descricaoSeo}" />
+    <meta property="og:url" content="${canonicalUrl}" />
+    <meta property="og:site_name" content="SUNCELL Assistência Técnica" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:image" content="${LOJAS[0].foto}" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="${hub.titulo}" />
+    <meta name="twitter:description" content="${hub.descricaoSeo}" />
+    <meta name="twitter:image" content="${LOJAS[0].foto}" />
+    `;
+
+    const schemas: object[] = [];
+    LOJAS.forEach((loja) => {
+      schemas.push({
+        "@context": "https://schema.org",
+        "@type": "MobilePhoneRepair",
+        "@id": `${APP_URL}/#loja-${loja.id}`,
+        "name": `SUNCELL Assistência Técnica - Unidade ${loja.id === "guaira" ? "Guaíra" : "Alto Boqueirão"}`,
+        "image": loja.foto,
+        "priceRange": "$$",
+        "telephone": loja.id === "guaira" ? "+5541999176640" : "+5541997501961",
+        "url": APP_URL,
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": loja.id === "guaira"
+            ? "Rua Maria Moscardi Fanini, 261, Dentro do Mercado Goes"
+            : "R. Pastor Antônio Polito, 1805, Dentro do Mercado Goes",
+          "addressLocality": "Curitiba",
+          "addressRegion": "PR",
+          "postalCode": loja.id === "guaira" ? "80220-450" : "81770-260",
+          "addressCountry": "BR"
+        }
+      });
+    });
+
+    schemas.push({
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": hub.h1,
+      "description": hub.descricaoSeo,
+      "url": canonicalUrl,
+      "isPartOf": { "@type": "WebSite", "name": "SUNCELL Assistência Técnica", "url": APP_URL }
+    });
+
+    if (hub.faqs && hub.faqs.length > 0) {
+      schemas.push({
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": hub.faqs.map(item => ({
+          "@type": "Question",
+          "name": item.q,
+          "acceptedAnswer": { "@type": "Answer", "text": item.a }
+        }))
+      });
+    }
+
+    const schemaScripts = schemas.map(schema => `
+    <script type="application/ld+json">${JSON.stringify(schema)}</script>`).join("");
+
+    html = html.replace("</head>", `${headInjections}${schemaScripts}
+</head>`);
+    fs.writeFileSync(targetFile, html, "utf-8");
+  }
+
   // ==========================================
   // 4. GERAR SITEMAP.XML (DINAMICAMENTE)
   // ==========================================
@@ -674,6 +772,7 @@ async function runPrerender() {
   HUBS_DATA.forEach((h) => {
     sitemapXml += `  <url>
     <loc>${APP_URL}/hub/${h.slug}</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>\n`;
@@ -682,18 +781,20 @@ async function runPrerender() {
   // Blog Hub e Artigos
   sitemapXml += `  <url>
     <loc>${APP_URL}/blog</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>\n`;
 
-  // lastmod só nos artigos novos desta leva (2026-12-06)
-  const BLOG_NOVOS_2026_12_06 = new Set([
-    "celular-nao-carrega-conector-de-carga-curitiba",
-    "bateria-de-celular-viciada-quando-trocar-curitiba",
-  ]);
+  // lastmod nos artigos novos/editados por leva
+  const BLOG_LASTMOD: Record<string, string> = {
+    "celular-nao-carrega-conector-de-carga-curitiba": "2026-12-06",
+    "bateria-de-celular-viciada-quando-trocar-curitiba": "2026-12-06",
+    "troca-vidro-traseiro-iphone-laser-curitiba": "2026-12-08",
+    "desoxidacao-celular-molhado-curitiba": "2026-12-08",
+  };
   BLOG_POSTS.forEach((b) => {
-    const lastmod = BLOG_NOVOS_2026_12_06.has(b.slug) ? `\n    <lastmod>2026-12-06</lastmod>` : "";
+    const lastmod = BLOG_LASTMOD[b.slug] ? `\n    <lastmod>${BLOG_LASTMOD[b.slug]}</lastmod>` : "";
     sitemapXml += `  <url>
     <loc>${APP_URL}/blog/${b.slug}</loc>${lastmod}
     <changefreq>weekly</changefreq>
@@ -720,7 +821,7 @@ Sitemap: ${APP_URL}/sitemap.xml
 `;
 
   const locals = paginas.filter(p => p.type === 'bairro' || p.type === 'cidade');
-  const summary = `# SUNCELL Assistência Técnica\n\nSite: ${APP_URL}\nIdioma: pt-BR\n\nDuas unidades físicas em Curitiba, dentro do Mercado Goes. As páginas de bairros e cidades orientam o deslocamento até essas lojas; não representam filiais adicionais. Valores, horários, peças e prazos devem ser confirmados com a unidade. Diagnóstico gratuito informado pela empresa. Nenhuma garantia de resultado de reparo, recuperação de dados ou posição em buscadores.\n\n${LOJAS.map(l => `## ${l.nome}\n${l.endereco}\nTelefone e WhatsApp: ${l.telefone}\n${l.linkWhats}`).join('\n\n')}\n\n## Diretório local\n${locals.map(p => `- [${p.nome}](${APP_URL}${rotaDe(p)}): ${p.description}`).join('\n')}\n\n## Blog\n${BLOG_POSTS.map(b => `- [${b.titulo}](${APP_URL}/blog/${b.slug}): ${b.resumo}`).join('\n')}\n`;
+  const summary = `# SUNCELL Assistência Técnica\n\nSite: ${APP_URL}\nIdioma: pt-BR\n\nDuas unidades físicas em Curitiba, dentro do Mercado Goes. As páginas de bairros e cidades orientam o deslocamento até essas lojas; não representam filiais adicionais. Valores, horários, peças e prazos devem ser confirmados com a unidade. Diagnóstico gratuito informado pela empresa. Nenhuma garantia de resultado de reparo, recuperação de dados ou posição em buscadores.\n\n${LOJAS.map(l => `## ${l.nome}\n${l.endereco}\nTelefone e WhatsApp: ${l.telefone}\n${l.linkWhats}`).join('\n\n')}\n\n## Diretório local\n${locals.map(p => `- [${p.nome}](${APP_URL}${rotaDe(p)}): ${p.description}`).join('\n')}\n\n## Hubs temáticos\n${HUBS_DATA.map(h => `- [${h.h1}](${APP_URL}/hub/${h.slug}): ${h.descricaoSeo}`).join('\n')}\n\n## Blog\n${BLOG_POSTS.map(b => `- [${b.titulo}](${APP_URL}/blog/${b.slug}): ${b.resumo}`).join('\n')}\n`;
   for (const dir of [PUBLIC_DIR, DIST_DIR]) {
     fs.writeFileSync(path.join(dir, 'llms.txt'), summary);
     const blogFull = BLOG_POSTS.map(b => `## ${b.titulo}\n${APP_URL}/blog/${b.slug}\n${b.resumo}\n${b.faqs.map(f => `${f.q}\n${f.a}`).join('\n\n')}`).join('\n\n');

@@ -117,7 +117,7 @@ export const HUBS_DATA: HubPageData[] = [
     servicosRelacionados: ["assistencia-tecnica-iphone-curitiba", "conserto-ipad", "conserto-apple-watch", "conserto-macbook"],
     aparelhosRelacionados: ["iphone"],
     faqs: [
-      { q: "Qual o benefício de consertar na SUNCELL comparado à autorizada?", a: "Oferecemos prazos muito mais rápidos (no mesmo dia em vez de semanas) e valores até 60% menores sem perder qualidade de peças e serviço." }
+      { q: "Qual o benefício de consertar na SUNCELL comparado à autorizada?", a: "Oferecemos atendimento no mesmo dia para os serviços mais comuns, com diagnóstico gratuito e orçamento sem compromisso antes de qualquer reparo." }
     ]
   },
   {
@@ -157,7 +157,7 @@ export const HUBS_DATA: HubPageData[] = [
     subtitulo: "Telas OLED, Super AMOLED, Incell e troca de vidro laminado mantendo o display original.",
     categoria: "Telas",
     icone: "Monitor",
-    descricaoSeo: "Troca de tela de celular trincada em Curitiba. Serviço expresso no mesmo dia com garantia de 6 meses.",
+    descricaoSeo: "Troca de tela de celular trincada em Curitiba. Serviço expresso no mesmo dia com garantia de 90 dias.",
     conteudoPrincipal: "A tela trincou ou ficou com linhas coloridas? Na SUNCELL oferecemos duas opções vantajosas: se o toque e a imagem funcionam, trocamos apenas o vidro com economia; se o display pifou, trocamos o módulo completo.",
     servicosRelacionados: ["troca-de-tela-curitiba", "troca-de-vidro", "troca-de-display"],
     aparelhosRelacionados: ["iphone", "samsung-galaxy", "xiaomi-redmi-poco", "motorola"],

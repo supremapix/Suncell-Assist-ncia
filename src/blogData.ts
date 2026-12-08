@@ -14,6 +14,106 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "troca-vidro-traseiro-iphone-laser-curitiba",
+    titulo: "Vidro Traseiro do iPhone Quebrado: Como Funciona a Troca a Laser em Curitiba",
+    resumo: "O vidro traseiro do iPhone trincou? Entenda por que ele quebra, os riscos de continuar usando, como funciona a troca a laser sem abrir o aparelho e onde fazer na SUNCELL em Curitiba, com diagnóstico gratuito.",
+    categoria: "Guia Tecnológico",
+    data: "2026-12-08",
+    tempoLeitura: "6 min de leitura",
+    autor: "Equipe Técnica SUNCELL",
+    imagem: "/assets/blog/troca-vidro-traseiro-iphone-laser-curitiba.svg",
+    tags: ["Vidro Traseiro", "iPhone", "Troca a Laser", "Curitiba", "Tampa Traseira"],
+    conteudoHtml: `
+      <h2>Por que o vidro traseiro do iPhone quebra?</h2>
+      <p>Desde o iPhone 8, a parte traseira do iPhone é de vidro para permitir o carregamento sem fio. Esse vidro é resistente, mas não é inquebrável: uma queda de quina, uma pancada na borda da câmera ou até a pressão no bolso da calça pode trincar a tampa traseira, mesmo com a tela da frente intacta.</p>
+      <p>O problema é que, diferente da tela, o vidro traseiro é colado diretamente na carcaça com uma cola muito forte. Por isso, a troca exige técnica e equipamento adequados — não é um serviço para tentar em casa.</p>
+
+      <h2>Quais são os riscos de continuar usando o iPhone com o vidro traseiro quebrado?</h2>
+      <ul>
+        <li><strong>Cortes nos dedos:</strong> os cacos e as bordas trincadas podem machucar a mão no uso diário.</li>
+        <li><strong>Entrada de poeira e umidade:</strong> as trincas abrem caminho para sujeira e água chegarem aos componentes internos, incluindo a bobina de carregamento sem fio e a bateria.</li>
+        <li><strong>Danos à câmera e ao carregamento sem fio:</strong> se a trinca atinge a região das lentes ou da bobina, o foco, o flash e a carga sem fio podem parar de funcionar.</li>
+        <li><strong>Piora progressiva:</strong> com o tempo, as trincas se espalham e pedaços do vidro podem se soltar.</li>
+      </ul>
+      <p>Enquanto não troca, use uma capinha que cubra toda a traseira para proteger os dedos e evitar que os cacos se soltem.</p>
+
+      <h2>Como funciona a troca do vidro traseiro a laser?</h2>
+      <p>Na SUNCELL, utilizamos máquina de laser de fibra óptica para a remoção do vidro traseiro quebrado. O processo funciona assim:</p>
+      <ol>
+        <li><strong>Diagnóstico gratuito:</strong> conferimos se o dano é só no vidro ou se atingiu câmera, bobina de carga sem fio, bateria ou placa.</li>
+        <li><strong>Laser na cola original:</strong> o laser aquece e enfraquece a cola que prende o vidro à carcaça, sem precisar forçar a tampa nem abrir o aparelho por dentro.</li>
+        <li><strong>Remoção dos cacos:</strong> os fragmentos são retirados um a um, com cuidado para não danificar os componentes internos.</li>
+        <li><strong>Limpeza e novo vidro:</strong> a superfície é limpa e o vidro traseiro novo é instalado com alinhamento e vedação adequados.</li>
+        <li><strong>Testes finais:</strong> conferimos câmeras, flash, carregamento sem fio e o funcionamento geral antes da entrega.</li>
+      </ol>
+      <p>Esse método evita o desmonte completo do iPhone e preserva o alinhamento de fábrica da carcaça.</p>
+
+      <h2>Troca de vidro traseiro apaga os dados do iPhone?</h2>
+      <p>Não. A troca do vidro traseiro não mexe nos seus arquivos, fotos ou aplicativos. Mesmo assim, recomendamos manter o backup em dia, como em qualquer manutenção.</p>
+
+      <h2>Onde trocar o vidro traseiro do iPhone em Curitiba?</h2>
+      <p>Leve o seu iPhone em uma de nossas duas unidades dentro do Mercado Goes: no Guaíra (Rua Maria Moscardi Fanini, 261) ou no Alto Boqueirão (R. Pastor Antônio Polito, 1805). O diagnóstico e o orçamento são 100% gratuitos e sem compromisso, todos os serviços têm garantia real de 90 dias e não é necessário agendamento. Ambas as unidades contam com estacionamento gratuito e segurança privada.</p>
+      <p>O prazo e o valor exatos dependem do modelo do iPhone e do estado do aparelho, e são confirmados após o diagnóstico gratuito na loja. O pagamento pode ser feito em dinheiro, Pix ou parcelado nos principais cartões de crédito.</p>
+    `,
+    faqs: [
+      { q: "É possível trocar só o vidro traseiro do iPhone, sem trocar a carcaça toda?", a: "Sim. Com a máquina de laser de fibra óptica, removemos o vidro quebrado enfraquecendo a cola original e instalamos um vidro traseiro novo, mantendo o alinhamento de fábrica da carcaça." },
+      { q: "O carregamento sem fio continua funcionando depois da troca?", a: "Sim. Testamos a bobina de carregamento sem fio, as câmeras e o flash antes da entrega. Se algum componente interno tiver sido danificado na queda, isso aparece no diagnóstico gratuito." },
+      { q: "A troca do vidro traseiro apaga meus dados?", a: "Não. O serviço não mexe nos seus arquivos, fotos ou aplicativos. Mesmo assim, mantenha o backup em dia." },
+      { q: "Quanto tempo demora e quanto custa?", a: "O prazo e o valor dependem do modelo do iPhone e são confirmados após o diagnóstico gratuito e sem compromisso em uma das nossas duas unidades em Curitiba." },
+      { q: "A troca do vidro traseiro tem garantia?", a: "Sim. Todos os serviços da SUNCELL acompanham garantia real de 90 dias com termo." }
+    ]
+  },
+  {
+    slug: "desoxidacao-celular-molhado-curitiba",
+    titulo: "Desoxidação de Celular Molhado em Curitiba: Como Funciona a Recuperação da Placa",
+    resumo: "Celular caiu na água e não liga, ou ligou e parou depois? Entenda o que é a oxidação da placa, por que o arroz não resolve, como funciona a desoxidação profissional e onde fazer na SUNCELL em Curitiba.",
+    categoria: "Guia de Emergência",
+    data: "2026-12-08",
+    tempoLeitura: "6 min de leitura",
+    autor: "Equipe Técnica SUNCELL",
+    imagem: "/assets/blog/desoxidacao-celular-molhado-curitiba.svg",
+    tags: ["Celular Molhado", "Desoxidação", "Recuperação de Placa", "Curitiba", "Caiu na Água"],
+    conteudoHtml: `
+      <h2>O que acontece dentro do celular quando ele molha?</h2>
+      <p>Quando a água entra no aparelho, ela atinge a placa lógica, os conectores e os componentes internos. Com a bateria conectada, a umidade provoca corrosão nas trilhas e nos contatos — é a chamada oxidação. Esse processo continua mesmo depois que o celular parece seco por fora, e é por isso que muitos aparelhos voltam a ligar no dia do acidente e param de funcionar dias depois.</p>
+      <p>Quanto mais tempo o celular molhado fica sem tratamento, maior o dano à placa. Água de piscina, de mar ou com produtos químicos acelera ainda mais a corrosão.</p>
+
+      <h2>Por que colocar no arroz não resolve?</h2>
+      <p>O arroz pode absorver um pouco da umidade superficial, mas não remove a água que já entrou na placa nem interrompe a oxidação dos contatos internos. Enquanto o celular fica no arroz, a corrosão continua agindo. O mesmo vale para secador de cabelo, que ainda pode empurrar a umidade para dentro do aparelho e danificar componentes com o calor.</p>
+      <p>Se o celular caiu na água, o correto é: desligar o aparelho, não conectar no carregador, não tentar ligar para testar e levar o quanto antes para a desoxidação profissional.</p>
+
+      <h2>Como funciona a desoxidação profissional na SUNCELL?</h2>
+      <ol>
+        <li><strong>Diagnóstico gratuito:</strong> avaliamos o estado do aparelho e identificamos quais componentes foram atingidos pela umidade.</li>
+        <li><strong>Abertura e inspeção da placa:</strong> o aparelho é aberto e a placa é inspecionada, inclusive com microscópio, para localizar pontos de oxidação.</li>
+        <li><strong>Banho ultrassônico:</strong> a placa passa por limpeza em banho ultrassônico com solução adequada, que remove resíduos e oxidação dos contatos.</li>
+        <li><strong>Secagem e testes elétricos:</strong> após a limpeza, testamos as tensões e o funcionamento dos circuitos antes de remontar.</li>
+        <li><strong>Reparo complementar, se necessário:</strong> se algum componente foi danificado pela corrosão, você recebe o orçamento completo antes de autorizar qualquer troca de peça.</li>
+      </ol>
+      <p>Nenhuma assistência pode garantir a recuperação de um aparelho molhado antes do diagnóstico — o resultado depende do tempo de exposição à água e do dano já causado à placa. O que a desoxidação faz é interromper a corrosão e dar ao aparelho a melhor chance de voltar a funcionar e de preservar seus dados.</p>
+
+      <h2>Sinais de que o celular molhado precisa de desoxidação</h2>
+      <ul>
+        <li>Não liga ou só liga conectado no carregador;</li>
+        <li>Tela com manchas, linhas ou toque falhando;</li>
+        <li>Alto-falante, microfone ou câmera pararam de funcionar;</li>
+        <li>Carregamento intermitente ou aviso de umidade no conector;</li>
+        <li>Aparelho esquentando ou descarregando muito rápido depois do contato com água.</li>
+      </ul>
+
+      <h2>Onde fazer desoxidação de celular em Curitiba?</h2>
+      <p>Traga o aparelho o quanto antes para uma de nossas duas unidades dentro do Mercado Goes: no Guaíra (Rua Maria Moscardi Fanini, 261) ou no Alto Boqueirão (R. Pastor Antônio Polito, 1805). O diagnóstico e o orçamento são 100% gratuitos e sem compromisso, todos os serviços têm garantia real de 90 dias e não é necessário agendamento. Ambas as unidades contam com estacionamento gratuito e segurança privada.</p>
+      <p>Não tente carregar o celular molhado no caminho: conectar o carregador com umidade interna pode causar curto e piorar o dano à placa.</p>
+    `,
+    faqs: [
+      { q: "Colocar o celular molhado no arroz funciona?", a: "Não. O arroz não remove a umidade interna da placa nem interrompe a oxidação. O correto é desligar o aparelho, não conectar no carregador e levar para a desoxidação profissional o quanto antes." },
+      { q: "O celular voltou a ligar depois de molhar. Preciso mesmo assim levar para avaliação?", a: "Sim. A oxidação continua agindo por dentro mesmo com o aparelho funcionando, e é comum o celular parar dias depois. A desoxidação interrompe a corrosão antes que o dano aumente." },
+      { q: "A desoxidação garante que o celular volta a funcionar?", a: "Nenhuma assistência pode garantir a recuperação antes do diagnóstico: o resultado depende do tempo de exposição à água e do dano à placa. Na SUNCELL o diagnóstico é gratuito e você só autoriza o serviço depois de saber o estado real do aparelho." },
+      { q: "Meus dados e fotos podem ser recuperados?", a: "Em muitos casos, sim: se a placa voltar a funcionar após a desoxidação, os dados costumam estar preservados. O diagnóstico gratuito indica as chances reais no seu caso, sem promessas antes da avaliação." },
+      { q: "Preciso agendar horário para levar o celular molhado?", a: "Não. Basta ir a uma de nossas duas unidades dentro do Mercado Goes, no Guaíra ou no Alto Boqueirão — não é necessário agendamento. Quanto antes, melhor para a placa." }
+    ]
+  },
+  {
     slug: "celular-nao-carrega-conector-de-carga-curitiba",
     titulo: "Celular Não Carrega? Conector de Carga com Mau Contato — Causas e Solução em Curitiba",
     resumo: "Seu celular só carrega em uma posição ou não reconhece o carregador? Entenda os sinais de conector de carga com defeito, o que testar em casa e como a SUNCELL resolve com diagnóstico gratuito em Curitiba.",
