@@ -52,7 +52,7 @@ export const BLOG_POSTS: BlogPost[] = [
         `,
     faqs: [
       { q: "Por que o Face ID parou de reconhecer meu rosto de repente?", a: "As causas mais comuns são queda ou pancada na parte frontal, umidade nos conectores, película ou capinha cobrindo os sensores e sujeira sobre o módulo TrueDepth. Se os testes básicos não resolverem, é caso de diagnóstico técnico." },
-      { q: "Aparece "Não é possível ativar o Face ID". Tem conserto?", a: "Muitas vezes, sim. Essa mensagem indica falha em algum componente do módulo TrueDepth ou nos conectores. O diagnóstico gratuito identifica se é conexão, oxidação ou dano no módulo antes de qualquer orçamento." },
+      { q: "Aparece 'Não é possível ativar o Face ID'. Tem conserto?", a: "Muitas vezes, sim. Essa mensagem indica falha em algum componente do módulo TrueDepth ou nos conectores. O diagnóstico gratuito identifica se é conexão, oxidação ou dano no módulo antes de qualquer orçamento." },
       { q: "Trocar a tela pode quebrar o Face ID?", a: "Pode, se a troca for feita sem cuidado com os flexíveis e sensores frontais. Por isso, em qualquer troca de tela, os sensores devem ser preservados e testados na entrega." },
       { q: "O reparo do Face ID apaga meus dados?", a: "Não. O serviço não apaga fotos, arquivos ou aplicativos. Mantenha o backup em dia e lembre a senha do iPhone para os testes de desbloqueio." },
       { q: "Quanto custa e quanto tempo demora?", a: "Depende do modelo do iPhone e do defeito encontrado. Na SUNCELL, o diagnóstico e o orçamento são gratuitos e sem compromisso, e todos os serviços têm garantia real de 90 dias." }
