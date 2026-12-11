@@ -769,10 +769,16 @@ async function runPrerender() {
   });
 
   // Hubs Temáticos
+  const HUB_LASTMOD: Record<string, string> = {
+    "samsung": "2026-12-11", "xiaomi": "2026-12-11", "notebook": "2026-12-11",
+    "computadores": "2026-12-11", "apple": "2026-12-11", "android": "2026-12-11",
+    "recuperacao": "2026-12-11", "troca-de-tela": "2026-12-11", "bateria": "2026-12-11",
+    "empresas": "2026-12-11",
+  };
   HUBS_DATA.forEach((h) => {
     sitemapXml += `  <url>
     <loc>${APP_URL}/hub/${h.slug}</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>${HUB_LASTMOD[h.slug] || "2026-12-08"}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>\n`;
@@ -781,7 +787,7 @@ async function runPrerender() {
   // Blog Hub e Artigos
   sitemapXml += `  <url>
     <loc>${APP_URL}/blog</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>\n`;
@@ -792,6 +798,8 @@ async function runPrerender() {
     "bateria-de-celular-viciada-quando-trocar-curitiba": "2026-12-06",
     "troca-vidro-traseiro-iphone-laser-curitiba": "2026-12-08",
     "desoxidacao-celular-molhado-curitiba": "2026-12-08",
+    "face-id-iphone-nao-reconhece-curitiba": "2026-12-11",
+    "celular-esquentando-desligando-sozinho-curitiba": "2026-12-11",
   };
   BLOG_POSTS.forEach((b) => {
     const lastmod = BLOG_LASTMOD[b.slug] ? `\n    <lastmod>${BLOG_LASTMOD[b.slug]}</lastmod>` : "";

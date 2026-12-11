@@ -57,7 +57,8 @@ export const HUBS_DATA: HubPageData[] = [
     servicosRelacionados: ["assistencia-tecnica-samsung-curitiba", "troca-de-display", "troca-de-conector-de-carga"],
     aparelhosRelacionados: ["samsung-galaxy"],
     faqs: [
-      { q: "A leitora de digital sob a tela continua funcionando após a troca de tela?", a: "Sim, ao utilizar telas originais ou premium homologadas, a biometria sob o display permanece 100% funcional." }
+      { q: "A leitora de digital sob a tela continua funcionando após a troca de tela?", a: "Sim, ao utilizar telas originais ou premium homologadas, a biometria sob o display permanece 100% funcional." },
+      { q: "Vocês atendem Samsung dobrável (Z Fold e Z Flip)?", a: "Sim, atendemos as linhas S, A e também Z Fold e Z Flip. O diagnóstico é gratuito e o orçamento é confirmado antes de qualquer reparo." }
     ]
   },
   {
@@ -72,7 +73,8 @@ export const HUBS_DATA: HubPageData[] = [
     servicosRelacionados: ["assistencia-tecnica-xiaomi-curitiba", "atualizacao-de-software", "troca-de-bateria-curitiba"],
     aparelhosRelacionados: ["xiaomi-redmi-poco"],
     faqs: [
-      { q: "Meu Xiaomi fica reiniciando na logo Mi/POCO, tem conserto?", a: "Sim, isso costuma ser defeito de firmware/software ou falha física no botão power. Diagnosticamos na hora gratuitamente." }
+      { q: "Meu Xiaomi fica reiniciando na logo Mi/POCO, tem conserto?", a: "Sim, isso costuma ser defeito de firmware/software ou falha física no botão power. Diagnosticamos na hora gratuitamente." },
+      { q: "Vocês têm peças para Redmi Note e Poco em estoque?", a: "Trabalhamos com peças para as linhas Redmi Note e Poco mais procuradas em Curitiba. A disponibilidade para o seu modelo é confirmada no diagnóstico gratuito, sem compromisso." }
     ]
   },
   {
@@ -87,7 +89,8 @@ export const HUBS_DATA: HubPageData[] = [
     servicosRelacionados: ["assistencia-tecnica-notebook-curitiba", "limpeza-interna", "formatacao", "backup"],
     aparelhosRelacionados: ["dell", "lenovo", "hp", "acer", "vaio", "asus"],
     faqs: [
-      { q: "Quanto tempo demora para colocar SSD no notebook?", a: "O upgrade com formatação do sistema e cópia dos seus arquivos fica pronto no mesmo dia em poucas horas." }
+      { q: "Quanto tempo demora para colocar SSD no notebook?", a: "O upgrade com formatação do sistema e cópia dos seus arquivos fica pronto no mesmo dia em poucas horas." },
+      { q: "Meu notebook esquenta e desliga sozinho. Tem conserto?", a: "Na maioria dos casos, sim: pode ser sujeira no sistema de refrigeração, pasta térmica ressecada ou defeito na placa. O diagnóstico gratuito identifica a causa antes do orçamento." }
     ]
   },
   {
@@ -102,7 +105,8 @@ export const HUBS_DATA: HubPageData[] = [
     servicosRelacionados: ["assistencia-tecnica-computador-curitiba", "limpeza-interna", "formatacao"],
     aparelhosRelacionados: ["alienware", "avell", "dell"],
     faqs: [
-      { q: "Vocês fazem montagem e gerenciamento de cabos de PC Gamer?", a: "Sim, montamos do zero ou reorganizamos o cabeamento e fluxo de ar do seu gabinete." }
+      { q: "Vocês fazem montagem e gerenciamento de cabos de PC Gamer?", a: "Sim, montamos do zero ou reorganizamos o cabeamento e fluxo de ar do seu gabinete." },
+      { q: "Vocês fazem upgrade de SSD e memória em computador de mesa?", a: "Sim. Avaliamos a compatibilidade da sua placa-mãe e indicamos o upgrade adequado, com cópia dos seus arquivos quando necessário." }
     ]
   },
   {
@@ -117,7 +121,8 @@ export const HUBS_DATA: HubPageData[] = [
     servicosRelacionados: ["assistencia-tecnica-iphone-curitiba", "conserto-ipad", "conserto-apple-watch", "conserto-macbook"],
     aparelhosRelacionados: ["iphone"],
     faqs: [
-      { q: "Qual o benefício de consertar na SUNCELL comparado à autorizada?", a: "Oferecemos atendimento no mesmo dia para os serviços mais comuns, com diagnóstico gratuito e orçamento sem compromisso antes de qualquer reparo." }
+      { q: "Qual o benefício de consertar na SUNCELL comparado à autorizada?", a: "Oferecemos atendimento no mesmo dia para os serviços mais comuns, com diagnóstico gratuito e orçamento sem compromisso antes de qualquer reparo." },
+      { q: "Vocês atendem iPad, Apple Watch e MacBook além do iPhone?", a: "Sim, atendemos todo o ecossistema Apple: iPhone, iPad, Apple Watch e MacBook, com diagnóstico gratuito nas duas unidades em Curitiba." }
     ]
   },
   {
@@ -132,7 +137,8 @@ export const HUBS_DATA: HubPageData[] = [
     servicosRelacionados: ["configuracao-android", "atualizacao-de-software", "troca-de-conector-de-carga"],
     aparelhosRelacionados: ["samsung-galaxy", "xiaomi-redmi-poco", "motorola", "realme"],
     faqs: [
-      { q: "Vocês fazem backup de dados antes de formatar o Android?", a: "Sim, salvamos todas as suas fotos, documentos e conversas de WhatsApp com total segurança." }
+      { q: "Vocês fazem backup de dados antes de formatar o Android?", a: "Sim, salvamos todas as suas fotos, documentos e conversas de WhatsApp com total segurança." },
+      { q: "Meu Android travou na tela da marca. Vocês recuperam?", a: "Na maioria dos casos, sim. Pode ser falha de software ou de hardware; o diagnóstico gratuito identifica a causa e as chances de preservar seus dados." }
     ]
   },
   {
@@ -147,7 +153,8 @@ export const HUBS_DATA: HubPageData[] = [
     servicosRelacionados: ["recuperacao-de-celular-molhado", "desoxidacao", "recuperacao-de-dados", "reparo-de-placa"],
     aparelhosRelacionados: ["iphone", "samsung-galaxy", "xiaomi-redmi-poco", "motorola"],
     faqs: [
-      { q: "Colocar celular molhado no arroz realmente funciona?", a: "Não! O arroz não remove a umidade interna e permite que a oxidação destrua as trilhas da placa. O correto é a desoxidação química profissional." }
+      { q: "Colocar celular molhado no arroz realmente funciona?", a: "Não! O arroz não remove a umidade interna e permite que a oxidação destrua as trilhas da placa. O correto é a desoxidação química profissional." },
+      { q: "Quanto tempo depois de molhar ainda dá para recuperar o celular?", a: "Quanto antes, melhor: a oxidação avança com o tempo. Não tente ligar nem carregar o aparelho molhado e traga para a desoxidação o quanto antes." }
     ]
   },
   {
@@ -162,7 +169,8 @@ export const HUBS_DATA: HubPageData[] = [
     servicosRelacionados: ["troca-de-tela-curitiba", "troca-de-vidro", "troca-de-display"],
     aparelhosRelacionados: ["iphone", "samsung-galaxy", "xiaomi-redmi-poco", "motorola"],
     faqs: [
-      { q: "Quanto tempo demora para trocar a tela do celular?", a: "Em média entre 40 minutos e 1 hora na nossa bancada física." }
+      { q: "Quanto tempo demora para trocar a tela do celular?", a: "Em média entre 40 minutos e 1 hora na nossa bancada física." },
+      { q: "Dá para trocar só o vidro e manter a tela original?", a: "Em muitos modelos, sim: se o toque e a imagem funcionam, a troca só do vidro mantém o display original. O diagnóstico gratuito confirma se o seu aparelho permite esse serviço." }
     ]
   },
   {
@@ -177,7 +185,8 @@ export const HUBS_DATA: HubPageData[] = [
     servicosRelacionados: ["troca-de-bateria-curitiba", "limpeza-interna"],
     aparelhosRelacionados: ["iphone", "samsung-galaxy", "xiaomi-redmi-poco", "motorola", "dell", "lenovo"],
     faqs: [
-      { q: "Como saber se a bateria precisa ser trocada?", a: "Se descarrega em poucas horas, esquenta excessivamente durante o carregamento ou empurra a tela para fora (estufamento)." }
+      { q: "Como saber se a bateria precisa ser trocada?", a: "Se descarrega em poucas horas, esquenta excessivamente durante o carregamento ou empurra a tela para fora (estufamento)." },
+      { q: "A troca de bateria apaga meus dados?", a: "Não. A troca de bateria não apaga fotos, arquivos ou aplicativos. Mesmo assim, manter o backup em dia é sempre recomendado." }
     ]
   },
   {
@@ -192,7 +201,8 @@ export const HUBS_DATA: HubPageData[] = [
     servicosRelacionados: ["assistencia-tecnica-notebook-curitiba", "assistencia-tecnica-celular-curitiba", "formatacao", "backup"],
     aparelhosRelacionados: ["iphone", "samsung-galaxy", "dell", "lenovo"],
     faqs: [
-      { q: "A SUNCELL emite Nota Fiscal Eletrônica (NF-e) para empresas?", a: "Sim, emitimos NF-e detalhada para todos os serviços prestados com faturamento corporativo." }
+      { q: "A SUNCELL emite Nota Fiscal Eletrônica (NF-e) para empresas?", a: "Sim, emitimos NF-e detalhada para todos os serviços prestados com faturamento corporativo." },
+      { q: "Vocês atendem frotas de celulares de empresas?", a: "Sim, atendemos empresas e frotas corporativas em Curitiba, com nota fiscal e faturamento. Fale com uma das unidades para montar o atendimento da sua equipe." }
     ]
   }
 ];

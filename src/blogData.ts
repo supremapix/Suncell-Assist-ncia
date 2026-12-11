@@ -14,6 +14,103 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "face-id-iphone-nao-reconhece-curitiba",
+    titulo: "Face ID Não Reconhece o Rosto? Causas e Conserto em Curitiba",
+    resumo: "O Face ID do iPhone parou de reconhecer seu rosto ou mostra erro ao configurar? Entenda as causas mais comuns, o que testar antes e como a SUNCELL diagnostica o módulo TrueDepth em Curitiba.",
+    categoria: "Guia Tecnológico",
+    data: "2026-12-11",
+    tempoLeitura: "6 min de leitura",
+    autor: "Equipe Técnica SUNCELL",
+    imagem: "/assets/blog/face-id-iphone-nao-reconhece-curitiba.svg",
+    tags: ["Face ID", "iPhone", "TrueDepth", "Curitiba", "Desbloqueio Facial"],
+    conteudoHtml: `
+      <h2>Como o Face ID funciona — e por que ele para de reconhecer</h2>
+      <p>O Face ID usa o módulo TrueDepth, um conjunto de sensores na parte frontal do iPhone: câmera infravermelha, projetor de pontos, iluminador e câmera frontal. Quando qualquer um desses componentes falha, o iPhone pode deixar de reconhecer o rosto, pedir a senha com frequência ou mostrar a mensagem de que não é possível ativar o Face ID.</p>
+      <p>As causas mais comuns que vemos na bancada são: queda ou pancada na região frontal, umidade ou oxidação nos conectores, película ou capinha cobrindo os sensores, sujeira sobre o módulo e, em alguns casos, falha eletrônica após troca de tela mal executada.</p>
+      <h2>O que testar antes de levar para a assistência</h2>
+      <ul>
+        <li><strong>Limpe a região frontal:</strong> poeira, gordura e resíduos sobre os sensores atrapalham a leitura.</li>
+        <li><strong>Retire película e capinha:</strong> acessórios que cobrem o entalhe ou a Ilha Dinâmica podem bloquear o projetor de pontos.</li>
+        <li><strong>Confira se o rosto está descoberto:</strong> óculos de sol com lente polarizada, máscara e chapéu podem interferir, dependendo do modelo.</li>
+        <li><strong>Reinicie o iPhone e atualize o iOS:</strong> falhas de software também podem travar o reconhecimento.</li>
+        <li><strong>Recadastre o rosto:</strong> em Ajustes, apague o cadastro e configure o Face ID novamente, em ambiente bem iluminado.</li>
+      </ul>
+      <p>Se mesmo assim o erro continuar — principalmente se apareceu depois de uma queda ou contato com água — o problema tende a ser físico e precisa de diagnóstico técnico. Evite insistir em recadastros repetidos: eles não corrigem sensor danificado.</p>
+      <h2>Como é o diagnóstico do Face ID na SUNCELL</h2>
+      <ol>
+        <li><strong>Diagnóstico gratuito:</strong> testamos câmera frontal, sensores e o comportamento do sistema ao tentar configurar o Face ID.</li>
+        <li><strong>Inspeção do módulo TrueDepth:</strong> com microscópio e ferramentas de bancada, conferimos conectores, flexíveis e sinais de oxidação ou dano por impacto.</li>
+        <li><strong>Orçamento sem compromisso:</strong> você sabe exatamente o que precisa ser reparado antes de autorizar qualquer serviço.</li>
+        <li><strong>Reparo e testes:</strong> após o reparo, testamos desbloqueio, cadastro de rosto e funcionamento geral antes da entrega.</li>
+      </ol>
+      <p>Nem todo defeito de Face ID tem a mesma solução: em alguns casos basta corrigir conexão ou oxidação; em outros, o módulo precisa de reparo especializado. Por isso não prometemos resultado antes do diagnóstico — o estado real do aparelho é que define o caminho.</p>
+      <h2>Face ID quebrado apaga os dados do iPhone?</h2>
+      <p>Não. O diagnóstico e o reparo do Face ID não apagam fotos, arquivos ou aplicativos. Mesmo assim, mantenha o backup em dia, como em qualquer manutenção, e lembre a sua senha do iPhone: ela será necessária para testar o desbloqueio.</p>
+      <h2>Onde consertar o Face ID em Curitiba?</h2>
+      <p>Leve o seu iPhone em uma de nossas duas unidades dentro do Mercado Goes: no Guaíra (Rua Maria Moscardi Fanini, 261) ou no Alto Boqueirão (R. Pastor Antônio Polito, 1805). O diagnóstico e o orçamento são 100% gratuitos e sem compromisso, todos os serviços têm garantia real de 90 dias e não é necessário agendamento. Ambas as unidades contam com estacionamento gratuito e segurança privada.</p>
+      <p>O prazo e o valor exatos dependem do modelo do iPhone e do defeito encontrado, e são confirmados após o diagnóstico gratuito na loja. O pagamento pode ser feito em dinheiro, Pix ou parcelado nos principais cartões de crédito.</p>
+        `,
+    faqs: [
+      { q: "Por que o Face ID parou de reconhecer meu rosto de repente?", a: "As causas mais comuns são queda ou pancada na parte frontal, umidade nos conectores, película ou capinha cobrindo os sensores e sujeira sobre o módulo TrueDepth. Se os testes básicos não resolverem, é caso de diagnóstico técnico." },
+      { q: "Aparece "Não é possível ativar o Face ID". Tem conserto?", a: "Muitas vezes, sim. Essa mensagem indica falha em algum componente do módulo TrueDepth ou nos conectores. O diagnóstico gratuito identifica se é conexão, oxidação ou dano no módulo antes de qualquer orçamento." },
+      { q: "Trocar a tela pode quebrar o Face ID?", a: "Pode, se a troca for feita sem cuidado com os flexíveis e sensores frontais. Por isso, em qualquer troca de tela, os sensores devem ser preservados e testados na entrega." },
+      { q: "O reparo do Face ID apaga meus dados?", a: "Não. O serviço não apaga fotos, arquivos ou aplicativos. Mantenha o backup em dia e lembre a senha do iPhone para os testes de desbloqueio." },
+      { q: "Quanto custa e quanto tempo demora?", a: "Depende do modelo do iPhone e do defeito encontrado. Na SUNCELL, o diagnóstico e o orçamento são gratuitos e sem compromisso, e todos os serviços têm garantia real de 90 dias." }
+    ]
+  },
+  {
+    slug: "celular-esquentando-desligando-sozinho-curitiba",
+    titulo: "Celular Esquentando e Desligando Sozinho: Causas e Reparo de Placa em Curitiba",
+    resumo: "Seu celular esquenta sem usar, desliga sozinho ou reinicia do nada? Entenda quando é bateria, quando é defeito na placa e como a SUNCELL diagnostica com laboratório de microssoldagem em Curitiba.",
+    categoria: "Guia de Emergência",
+    data: "2026-12-11",
+    tempoLeitura: "6 min de leitura",
+    autor: "Equipe Técnica SUNCELL",
+    imagem: "/assets/blog/celular-esquentando-desligando-sozinho-curitiba.svg",
+    tags: ["Celular Esquentando", "Desligando Sozinho", "Reparo de Placa", "Curitiba", "Microssoldagem"],
+    conteudoHtml: `
+      <h2>Celular esquentando é normal até que ponto?</h2>
+      <p>É normal o celular aquecer um pouco durante jogos, gravação de vídeo, carregamento rápido ou uso do GPS. O sinal de alerta é outro: o aparelho esquenta parado no bolso, fica quente em tarefas simples, desliga sozinho, reinicia do nada ou a bateria acaba em poucas horas mesmo sem uso.</p>
+      <p>Esses sintomas indicam consumo anormal de energia. As causas mais comuns são bateria desgastada ou estufada, aplicativo ou sistema com problema, curto em algum componente da placa lógica ou dano causado por umidade e oxidação.</p>
+      <h2>Sinais de que o problema pode ser na placa</h2>
+      <ul>
+        <li>Esquenta mesmo desligado ou em repouso, sem carregar;</li>
+        <li>Desliga sozinho com bateria ainda carregada;</li>
+        <li>Reinicia em sequência ou trava na tela da marca;</li>
+        <li>Bateria descarrega muito rápido, mesmo após troca recente;</li>
+        <li>O defeito começou depois de queda ou contato com água.</li>
+      </ul>
+      <p>Se a bateria estiver estufada — tela levantando ou traseira empurrada para fora — pare de usar e de carregar o aparelho e leve para avaliação: bateria estufada é risco e precisa de troca.</p>
+      <h2>O que testar antes de levar para a assistência</h2>
+      <ul>
+        <li><strong>Reinicie o aparelho</strong> e atualize o sistema e os aplicativos;</li>
+        <li><strong>Observe quais aplicativos</strong> consomem mais bateria nos ajustes do sistema;</li>
+        <li><strong>Retire a capinha</strong> durante o carregamento e evite usar o celular carregando;</li>
+        <li><strong>Use carregador e cabo de qualidade</strong> — acessório ruim também gera aquecimento.</li>
+      </ul>
+      <p>Se o aquecimento e os desligamentos continuarem, não insista: curto na placa tende a piorar com o tempo e pode danificar outros componentes, inclusive a bateria nova.</p>
+      <h2>Como funciona o diagnóstico e o reparo de placa na SUNCELL</h2>
+      <ol>
+        <li><strong>Diagnóstico gratuito:</strong> medimos o consumo do aparelho em repouso e em uso para confirmar se há fuga de corrente.</li>
+        <li><strong>Teste de bateria e periféricos:</strong> descartamos primeiro as causas simples, como bateria desgastada e conectores.</li>
+        <li><strong>Inspeção da placa com microscópio:</strong> procuramos oxidação, componentes aquecendo e trilhas danificadas.</li>
+        <li><strong>Microssoldagem:</strong> quando o defeito é um componente da placa, o reparo é feito no nosso laboratório de microssoldagem, com bancadas antiestáticas.</li>
+        <li><strong>Testes finais:</strong> conferimos consumo, temperatura, carregamento e funcionamento geral antes da entrega.</li>
+      </ol>
+      <p>Nenhuma assistência séria promete o resultado de um reparo de placa antes do diagnóstico: o que define a viabilidade é o componente atingido e o estado geral da placa. Na SUNCELL, você recebe o orçamento completo antes de autorizar qualquer serviço.</p>
+      <h2>Onde consertar celular esquentando em Curitiba?</h2>
+      <p>Traga o aparelho para uma de nossas duas unidades dentro do Mercado Goes: no Guaíra (Rua Maria Moscardi Fanini, 261) ou no Alto Boqueirão (R. Pastor Antônio Polito, 1805). O diagnóstico e o orçamento são 100% gratuitos e sem compromisso, todos os serviços têm garantia real de 90 dias e não é necessário agendamento. Ambas as unidades contam com estacionamento gratuito e segurança privada.</p>
+      <p>O prazo e o valor exatos dependem do modelo e do defeito encontrado na placa ou na bateria, e são confirmados após o diagnóstico gratuito na loja. O pagamento pode ser feito em dinheiro, Pix ou parcelado nos principais cartões de crédito.</p>
+        `,
+    faqs: [
+      { q: "Celular esquentando parado é defeito?", a: "Sim, é sinal de alerta. Aquecer um pouco em jogo ou carregamento é normal; esquentar em repouso indica consumo anormal, que pode ser bateria desgastada, curto em componente da placa ou oxidação." },
+      { q: "Celular desligando sozinho pode ser só a bateria?", a: "Pode, principalmente se a bateria já tem anos de uso ou está estufada. Mas desligamentos com bateria carregada também acontecem por defeito na placa — o diagnóstico mede o consumo e separa uma causa da outra." },
+      { q: "Trocar a bateria resolve o aquecimento?", a: "Resolve quando a causa é a bateria. Se houver curto na placa, a bateria nova também vai descarregar rápido e esquentar. Por isso o diagnóstico vem antes da troca." },
+      { q: "Reparo de placa apaga meus dados?", a: "O objetivo do reparo é recuperar o aparelho mantendo os dados. Ainda assim, nenhum reparo de placa pode ser garantido antes do diagnóstico, e manter backup em dia é sempre recomendado." },
+      { q: "Quanto custa o reparo de placa?", a: "Depende do modelo e do componente defeituoso. Na SUNCELL o diagnóstico e o orçamento são gratuitos e sem compromisso, e todos os serviços têm garantia real de 90 dias." }
+    ]
+  },
+  {
     slug: "troca-vidro-traseiro-iphone-laser-curitiba",
     titulo: "Vidro Traseiro do iPhone Quebrado: Como Funciona a Troca a Laser em Curitiba",
     resumo: "O vidro traseiro do iPhone trincou? Entenda por que ele quebra, os riscos de continuar usando, como funciona a troca a laser sem abrir o aparelho e onde fazer na SUNCELL em Curitiba, com diagnóstico gratuito.",
