@@ -14,6 +14,95 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "troca-camera-celular-foto-embacada-curitiba",
+    titulo: "Câmera do Celular Embaçada ou Tremendo: Troca de Câmera em Curitiba",
+    resumo: "Foto embaçada, câmera tremendo, manchas na imagem ou câmera que não abre? Entenda as causas mais comuns e como a SUNCELL diagnostica e troca o módulo de câmera em Curitiba.",
+    categoria: "Guia Tecnológico",
+    data: "2026-12-15",
+    tempoLeitura: "6 min de leitura",
+    autor: "Equipe Técnica SUNCELL",
+    imagem: "/assets/blog/troca-camera-celular-foto-embacada-curitiba.svg",
+    tags: ["Troca de Câmera", "Câmera Embaçada", "iPhone", "Android", "Curitiba"],
+    conteudoHtml: `
+      <h2>Sinais de que a câmera do celular precisa de reparo</h2>
+      <p>A câmera é um dos componentes que mais sofrem com quedas. Os sintomas mais comuns que recebemos na bancada são: foto embaçada mesmo com a lente limpa, imagem tremendo ou vibrando ao abrir a câmera, manchas e pontos escuros nas fotos, câmera que não foca, tela preta ao abrir o aplicativo de câmera e mensagens de erro ao tentar fotografar.</p>
+      <p>Esses defeitos têm causas diferentes. Poeira ou umidade dentro da lente geram manchas e embaçamento. Queda pode danificar o estabilizador óptico, e aí a imagem treme. Já a tela preta ou o erro ao abrir costumam indicar falha no módulo da câmera, no cabo flexível ou nos conectores da placa.</p>
+      <h2>O que testar antes de levar para a assistência</h2>
+      <ul>
+        <li><strong>Limpe a lente por fora:</strong> gordura e poeira sobre o vidro da câmera são a causa mais simples de foto embaçada.</li>
+        <li><strong>Retire a capinha:</strong> capinhas mal encaixadas podem cobrir parte da lente ou do flash.</li>
+        <li><strong>Reinicie o aparelho</strong> e teste a câmera em outro aplicativo, para descartar falha de software.</li>
+        <li><strong>Confira se o defeito é na câmera frontal, na traseira ou nas duas:</strong> essa informação ajuda muito no diagnóstico.</li>
+      </ul>
+      <p>Se a mancha continua sempre no mesmo lugar da foto, se a imagem treme ou se a câmera não abre, o problema tende a ser físico. Não tente abrir o aparelho nem soprar ar dentro da lente: isso pode empurrar poeira para dentro do módulo e piorar o defeito.</p>
+      <h2>Como é a troca de câmera na SUNCELL</h2>
+      <ol>
+        <li><strong>Diagnóstico gratuito:</strong> testamos foco, estabilização, flash, câmera frontal e traseira e conferimos se o defeito está no módulo, no flexível ou na placa.</li>
+        <li><strong>Orçamento sem compromisso:</strong> você sabe exatamente qual peça precisa ser trocada antes de autorizar o serviço.</li>
+        <li><strong>Troca do módulo:</strong> a substituição é feita em bancada antiestática, com cuidado com os sensores e flexíveis ao redor da câmera.</li>
+        <li><strong>Testes finais:</strong> conferimos foto, vídeo, foco, zoom e flash antes da entrega do aparelho.</li>
+      </ol>
+      <p>Nem todo defeito de câmera exige troca do módulo completo: em alguns casos o problema está no vidro da lente ou na conexão. É o diagnóstico que define o reparo certo para o seu aparelho, sem trocar peça à toa.</p>
+      <h2>Trocar a câmera apaga fotos e dados?</h2>
+      <p>Não. A troca do módulo de câmera não apaga fotos, arquivos ou aplicativos. Mesmo assim, manter o backup em dia é sempre recomendado antes de qualquer manutenção.</p>
+      <h2>Onde trocar a câmera do celular em Curitiba?</h2>
+      <p>Leve o aparelho em uma de nossas duas unidades dentro do Mercado Goes: no Guaíra (Rua Maria Moscardi Fanini, 261) ou no Alto Boqueirão (R. Pastor Antônio Polito, 1805). O diagnóstico e o orçamento são 100% gratuitos e sem compromisso, todos os serviços têm garantia real de 90 dias e não é necessário agendamento. Ambas as unidades contam com estacionamento gratuito e segurança privada.</p>
+      <p>O valor exato depende do modelo do aparelho e do módulo de câmera necessário, e é confirmado após o diagnóstico gratuito na loja. O pagamento pode ser feito em dinheiro, Pix ou parcelado nos principais cartões de crédito.</p>
+        `,
+    faqs: [
+      { q: "Por que a câmera do meu celular ficou embaçada de repente?", a: "As causas mais comuns são sujeira ou umidade dentro da lente, dano após queda e desgaste do módulo. Se limpar a lente por fora não resolver, é caso de diagnóstico técnico." },
+      { q: "Câmera tremendo ou vibrando tem conserto?", a: "Na maioria dos casos, sim. A vibração costuma ser defeito no estabilizador óptico do módulo, geralmente após queda. O diagnóstico gratuito confirma se a troca do módulo resolve." },
+      { q: "Manchas escuras nas fotos são defeito da câmera?", a: "Podem ser poeira ou fungo dentro da lente. Quando a mancha aparece sempre no mesmo lugar da foto, o problema está no módulo da câmera e não na tela." },
+      { q: "A troca de câmera apaga minhas fotos?", a: "Não. O serviço não apaga fotos, arquivos ou aplicativos. Mantenha o backup em dia, como em qualquer manutenção." },
+      { q: "Quanto custa trocar a câmera do celular?", a: "Depende do modelo do aparelho e do módulo necessário. Na SUNCELL, o diagnóstico e o orçamento são gratuitos e sem compromisso, e todos os serviços têm garantia real de 90 dias." }
+    ]
+  },
+  {
+    slug: "celular-nao-liga-o-que-fazer-curitiba",
+    titulo: "Celular Não Liga: O Que Fazer e Como é o Diagnóstico em Curitiba",
+    resumo: "Seu celular apagou e não liga de jeito nenhum? Veja o que testar com segurança, o que não fazer e como a SUNCELL diagnostica bateria, tela e placa em Curitiba.",
+    categoria: "Guia de Emergência",
+    data: "2026-12-15",
+    tempoLeitura: "6 min de leitura",
+    autor: "Equipe Técnica SUNCELL",
+    imagem: "/assets/blog/celular-nao-liga-o-que-fazer-curitiba.svg",
+    tags: ["Celular Não Liga", "Diagnóstico", "Reparo de Placa", "Bateria", "Curitiba"],
+    conteudoHtml: `
+      <h2>Celular que não liga: as causas mais comuns</h2>
+      <p>Quando o celular apaga e não responde ao botão de ligar, as causas mais frequentes são: bateria totalmente descarregada ou desgastada, defeito no conector de carga, tela quebrada (o aparelho até liga, mas não mostra imagem), falha de software e, nos casos mais sérios, defeito na placa lógica, muitas vezes depois de queda ou contato com água.</p>
+      <p>Identificar a causa certa é o que separa um reparo simples de uma troca de peça desnecessária. Por isso, antes de qualquer orçamento, o aparelho precisa passar por diagnóstico.</p>
+      <h2>O que testar em casa, com segurança</h2>
+      <ul>
+        <li><strong>Deixe carregando por um tempo</strong> com carregador e cabo de qualidade, e observe se aparece o ícone de bateria ou algum sinal de vida.</li>
+        <li><strong>Teste outro cabo e outra fonte:</strong> acessório defeituoso é uma causa comum de celular que parece morto.</li>
+        <li><strong>Force a reinicialização</strong> com a combinação de botões do seu modelo, conforme o manual do fabricante.</li>
+        <li><strong>Observe sinais:</strong> vibração ao ligar, som de notificação ou luz de LED indicam que o aparelho liga e o problema pode ser a tela.</li>
+      </ul>
+      <p>Evite deixar o aparelho carregando por horas se ele esquentar, se a bateria estiver estufada ou se houve contato com água. Nesses casos, desligue o carregador e leve para avaliação: insistir pode agravar o defeito na placa.</p>
+      <h2>Como é o diagnóstico na SUNCELL</h2>
+      <ol>
+        <li><strong>Diagnóstico gratuito:</strong> medimos o consumo do aparelho na fonte de bancada para saber se ele recebe energia e onde o circuito para.</li>
+        <li><strong>Teste de bateria, conector e tela:</strong> descartamos primeiro as causas simples, na ordem certa.</li>
+        <li><strong>Inspeção da placa com microscópio:</strong> procuramos oxidação, curto e componentes danificados.</li>
+        <li><strong>Orçamento sem compromisso:</strong> você recebe o diagnóstico completo e só autoriza o reparo se fizer sentido para você.</li>
+        <li><strong>Reparo e testes:</strong> após o serviço, testamos ligação, carregamento, tela, áudio e funcionamento geral antes da entrega.</li>
+      </ol>
+      <p>Nenhuma assistência séria promete recuperar um aparelho que não liga antes do diagnóstico: o que define a viabilidade é a causa encontrada, seja bateria, tela ou placa. Na SUNCELL, o laboratório de microssoldagem permite reparar defeitos de placa que muitas lojas condenam sem analisar.</p>
+      <h2>E os meus dados?</h2>
+      <p>O objetivo do reparo é recuperar o aparelho mantendo fotos, arquivos e aplicativos. Ainda assim, nenhum reparo pode ser garantido antes do diagnóstico, e manter backup em dia continua sendo a melhor proteção.</p>
+      <h2>Onde levar celular que não liga em Curitiba?</h2>
+      <p>Traga o aparelho para uma de nossas duas unidades dentro do Mercado Goes: no Guaíra (Rua Maria Moscardi Fanini, 261) ou no Alto Boqueirão (R. Pastor Antônio Polito, 1805). O diagnóstico e o orçamento são 100% gratuitos e sem compromisso, todos os serviços têm garantia real de 90 dias e não é necessário agendamento. Ambas as unidades contam com estacionamento gratuito e segurança privada.</p>
+      <p>O valor exato depende da causa encontrada no diagnóstico, e é confirmado na loja antes de qualquer serviço. O pagamento pode ser feito em dinheiro, Pix ou parcelado nos principais cartões de crédito.</p>
+        `,
+    faqs: [
+      { q: "Celular não liga nem carregando. O que pode ser?", a: "Pode ser bateria desgastada, conector de carga com defeito, tela quebrada ou defeito na placa. O diagnóstico com fonte de bancada identifica onde o circuito para." },
+      { q: "O celular vibra, mas a tela continua preta. É a tela?", a: "É um sinal forte de que o aparelho liga e o problema está na tela ou no flexível dela. O diagnóstico confirma antes de qualquer troca." },
+      { q: "Deixar carregando a noite toda resolve?", a: "Só se for apenas bateria zerada. Se o aparelho esquenta, está estufado ou molhou, não insista no carregador e leve para avaliação." },
+      { q: "Celular que não liga tem conserto ou perdi o aparelho?", a: "Na maioria dos casos tem conserto, seja bateria, conector, tela ou reparo de placa. A viabilidade só pode ser confirmada após o diagnóstico gratuito." },
+      { q: "Quanto custa o diagnóstico?", a: "Na SUNCELL, o diagnóstico e o orçamento são 100% gratuitos e sem compromisso, e todos os serviços têm garantia real de 90 dias." }
+    ]
+  },
+  {
     slug: "face-id-iphone-nao-reconhece-curitiba",
     titulo: "Face ID Não Reconhece o Rosto? Causas e Conserto em Curitiba",
     resumo: "O Face ID do iPhone parou de reconhecer seu rosto ou mostra erro ao configurar? Entenda as causas mais comuns, o que testar antes e como a SUNCELL diagnostica o módulo TrueDepth em Curitiba.",
