@@ -14,6 +14,104 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "celular-sem-som-alto-falante-microfone-curitiba",
+    titulo: "Celular Sem Som: Alto-Falante e Microfone com Defeito — Diagnóstico em Curitiba",
+    resumo: "Celular sem som na ligação, áudio chiando, microfone que ninguém escuta ou alto-falante estourado? Entenda as causas e como a SUNCELL diagnostica e repara o áudio do celular em Curitiba.",
+    categoria: "Guia Tecnológico",
+    data: "2026-12-18",
+    tempoLeitura: "6 min de leitura",
+    autor: "Equipe Técnica SUNCELL",
+    imagem: "/assets/blog/celular-sem-som-alto-falante-microfone-curitiba.svg",
+    tags: ["Alto-Falante", "Microfone", "Celular Sem Som", "Áudio", "Curitiba"],
+    conteudoHtml: `
+      <h2>Sinais de defeito no áudio do celular</h2>
+      <p>Problemas de áudio aparecem de várias formas: você não escuta quem ligou, a outra pessoa não escuta você, o som sai chiando ou distorcido, o alto-falante estoura nos volumes mais altos, o viva-voz não funciona ou o celular só tem som com fone de ouvido conectado.</p>
+      <p>Cada sintoma aponta para uma parte diferente do circuito de áudio: o fone de ouvido interno (auricular), o alto-falante principal, o microfone de chamadas, o microfone de gravação ou, em casos mais raros, o circuito de áudio da placa. Confundir a peça certa com a errada é o erro mais comum em reparos de som.</p>
+      <h2>O que testar antes de levar para a assistência</h2>
+      <ul>
+        <li><strong>Retire a capinha e limpe as saídas de som:</strong> poeira e fiapos acumulados na grade do alto-falante e no furinho do microfone abafam o áudio e são a causa mais simples de som baixo.</li>
+        <li><strong>Teste uma ligação no viva-voz e outra normal:</strong> se o viva-voz funciona e a ligação normal não, o defeito tende a ser no auricular; se ninguém te escuta em nenhum dos dois, suspeite do microfone.</li>
+        <li><strong>Grave um áudio no gravador de voz</strong> e ouça o resultado: isso separa defeito de microfone de defeito de alto-falante.</li>
+        <li><strong>Desconecte acessórios Bluetooth</strong> e confira se o som não está sendo enviado para outro aparelho.</li>
+        <li><strong>Reinicie o celular</strong> para descartar uma falha momentânea de software.</li>
+      </ul>
+      <p>Não enfie agulha, clipe ou ar comprimido nas saídas de som para limpar: isso pode furar a tela de proteção e empurrar a sujeira para cima do alto-falante, piorando o defeito. A limpeza interna é feita com o aparelho aberto, na bancada.</p>
+      <h2>Como é o reparo de áudio na SUNCELL</h2>
+      <ol>
+        <li><strong>Diagnóstico gratuito:</strong> testamos auricular, alto-falante, microfones e gravação, e conferimos se o defeito é sujeira, peça ou placa.</li>
+        <li><strong>Limpeza técnica, quando basta:</strong> em parte dos casos, a limpeza interna das grades e dos contatos resolve sem trocar peça.</li>
+        <li><strong>Orçamento sem compromisso:</strong> você sabe qual peça precisa de troca antes de autorizar qualquer serviço.</li>
+        <li><strong>Troca da peça com defeito:</strong> alto-falante, auricular ou microfone substituídos em bancada antiestática.</li>
+        <li><strong>Testes finais:</strong> ligação, viva-voz, gravação de áudio, vídeos e notificações conferidos antes da entrega.</li>
+      </ol>
+      <p>Quando o defeito está no circuito de áudio da placa, o laboratório de microssoldagem da SUNCELL permite o reparo no nível do componente, sem condenar o aparelho por um problema de som.</p>
+      <h2>Trocar alto-falante ou microfone apaga meus dados?</h2>
+      <p>Não. O reparo de áudio não apaga fotos, arquivos ou aplicativos. Mesmo assim, manter o backup em dia é sempre recomendado antes de qualquer manutenção.</p>
+      <h2>Onde consertar o som do celular em Curitiba?</h2>
+      <p>Leve o aparelho em uma de nossas duas unidades dentro do Mercado Goes: no Guaíra (Rua Maria Moscardi Fanini, 261) ou no Alto Boqueirão (R. Pastor Antônio Polito, 1805). O diagnóstico e o orçamento são 100% gratuitos e sem compromisso, todos os serviços têm garantia real de 90 dias e não é necessário agendamento. Ambas as unidades contam com estacionamento gratuito e segurança privada.</p>
+      <p>O valor exato depende da peça necessária para o modelo do seu aparelho e é confirmado após o diagnóstico gratuito na loja. O pagamento pode ser feito em dinheiro, Pix ou parcelado nos principais cartões de crédito.</p>
+        `,
+    faqs: [
+      { q: "Por que meu celular ficou sem som na ligação?", a: "As causas mais comuns são defeito no auricular (o fone interno de chamadas), sujeira acumulada na saída de som ou falha de software. Testar o viva-voz ajuda a separar: se ele funciona, o problema tende a ser o auricular." },
+      { q: "Ninguém me escuta na ligação. É o microfone?", a: "Geralmente sim: microfone de chamadas com defeito ou obstruído por sujeira. Gravar um áudio no gravador de voz confirma — se a gravação sai muda ou chiando, o microfone precisa de limpeza técnica ou troca." },
+      { q: "Alto-falante chiando ou estourado tem conserto?", a: "Tem. Chiado e distorção costumam ser desgaste ou dano na membrana do alto-falante, muitas vezes após queda ou contato com umidade. A troca do módulo de alto-falante resolve, após o diagnóstico confirmar a causa." },
+      { q: "Limpeza resolve problema de som baixo?", a: "Em muitos casos, sim. Poeira e fiapos nas grades do alto-falante e do microfone abafam o áudio. A limpeza interna é feita com o aparelho aberto; não use agulhas ou ar comprimido em casa, pois isso pode piorar o defeito." },
+      { q: "Quanto custa consertar o som do celular?", a: "Depende do modelo e da peça necessária. Na SUNCELL, o diagnóstico e o orçamento são gratuitos e sem compromisso, e todos os serviços têm garantia real de 90 dias." }
+    ]
+  },
+  {
+    slug: "celular-travando-lento-memoria-software-curitiba",
+    titulo: "Celular Travando e Lento: Memória, Software ou Hardware? Guia em Curitiba",
+    resumo: "Celular travando, lento para abrir aplicativos e esquentando no uso simples? Veja como identificar se a causa é memória cheia, software ou hardware e o que a SUNCELL faz em Curitiba.",
+    categoria: "Análise e Dicas",
+    data: "2026-12-18",
+    tempoLeitura: "6 min de leitura",
+    autor: "Equipe Técnica SUNCELL",
+    imagem: "/assets/blog/celular-travando-lento-memoria-software-curitiba.svg",
+    tags: ["Celular Lento", "Celular Travando", "Formatação", "Memória Cheia", "Curitiba"],
+    conteudoHtml: `
+      <h2>Por que o celular fica lento e travando?</h2>
+      <p>Um celular que trava ao abrir aplicativos, demora para responder ao toque e demora até para digitar costuma ter uma destas causas: memória de armazenamento quase cheia, muitos aplicativos rodando e consumindo recursos, sistema desatualizado ou com falhas, bateria desgastada que já não entrega energia com estabilidade, ou — nos casos mais sérios — defeito de hardware na memória ou na placa.</p>
+      <p>O sintoma é parecido, mas o conserto é bem diferente para cada causa. É por isso que formatar o aparelho no escuro, sem diagnóstico, às vezes não resolve nada: se a causa for hardware, a lentidão volta em poucos dias.</p>
+      <h2>O que você pode fazer em casa, com segurança</h2>
+      <ul>
+        <li><strong>Confira o armazenamento:</strong> nas configurações, veja quanto espaço livre resta. Com a memória praticamente cheia, o sistema perde fôlego para trabalhar.</li>
+        <li><strong>Apague o que não usa:</strong> vídeos repetidos, downloads esquecidos e aplicativos abandonados são os primeiros candidatos — sempre com backup do que importa.</li>
+        <li><strong>Atualize o sistema e os aplicativos:</strong> atualizações corrigem falhas que causam travamentos.</li>
+        <li><strong>Reinicie o aparelho:</strong> um reinício limpa processos travados e devolve fluidez temporária.</li>
+        <li><strong>Observe a bateria:</strong> se a lentidão vem junto de desligamentos e inchaço, o problema pode ser a bateria, não o software.</li>
+      </ul>
+      <p>Evite instalar aplicativos que prometem acelerar o celular milagrosamente: muitos só consomem mais memória e exibem propaganda. E nunca formate o aparelho sem backup completo — formatação apaga tudo que não estiver salvo.</p>
+      <h2>Quando a lentidão é caso de assistência técnica</h2>
+      <ul>
+        <li>O celular continua travando mesmo depois de liberar espaço e atualizar.</li>
+        <li>Ele reinicia sozinho, congela na tela inicial ou nem termina de ligar.</li>
+        <li>A lentidão apareceu depois de uma queda ou de contato com água.</li>
+        <li>A bateria está estufada, dura poucas horas ou o aparelho esquenta parado.</li>
+        <li>Você precisa dos dados que estão no aparelho e não quer arriscar uma formatação.</li>
+      </ul>
+      <h2>Como é o diagnóstico na SUNCELL</h2>
+      <ol>
+        <li><strong>Diagnóstico gratuito:</strong> verificamos armazenamento, saúde da bateria, comportamento do sistema e sinais de defeito de hardware.</li>
+        <li><strong>Backup antes de tudo:</strong> quando o serviço envolve formatação ou atualização de software, orientamos e priorizamos a preservação dos seus dados.</li>
+        <li><strong>Serviço certo para a causa certa:</strong> limpeza de software, formatação e reinstalação do sistema, troca de bateria ou reparo de placa — só o que o diagnóstico indicar.</li>
+        <li><strong>Orçamento sem compromisso:</strong> você aprova o serviço sabendo exatamente o que será feito.</li>
+        <li><strong>Testes finais:</strong> abertura de aplicativos, chamadas, câmera e fluidez geral conferidos antes da entrega.</li>
+      </ol>
+      <p>Formatação e atualização de software fazem parte dos serviços da SUNCELL, assim como backup e limpeza interna. Quando a causa é hardware, o laboratório de microssoldagem permite reparar a placa em vez de condenar o aparelho.</p>
+      <h2>Onde levar celular travando em Curitiba?</h2>
+      <p>Traga o aparelho para uma de nossas duas unidades dentro do Mercado Goes: no Guaíra (Rua Maria Moscardi Fanini, 261) ou no Alto Boqueirão (R. Pastor Antônio Polito, 1805). O diagnóstico e o orçamento são 100% gratuitos e sem compromisso, todos os serviços têm garantia real de 90 dias e não é necessário agendamento. Ambas as unidades contam com estacionamento gratuito e segurança privada.</p>
+      <p>O valor exato depende da causa encontrada no diagnóstico e é confirmado na loja antes de qualquer serviço. O pagamento pode ser feito em dinheiro, Pix ou parcelado nos principais cartões de crédito.</p>
+        `,
+    faqs: [
+      { q: "Formatar o celular resolve os travamentos?", a: "Resolve quando a causa é software ou excesso de arquivos e aplicativos. Se a causa for bateria desgastada ou defeito de hardware, a lentidão volta. O diagnóstico gratuito identifica a causa antes de apagar qualquer dado." },
+      { q: "Celular lento pode ser a bateria?", a: "Pode. Bateria desgastada ou estufada entrega energia de forma instável e o sistema reduz o desempenho ou desliga o aparelho. Se a lentidão vem com desligamentos e pouca duração, vale testar a bateria." },
+      { q: "Vou perder minhas fotos se formatar?", a: "Formatação apaga o que não estiver em backup. Na SUNCELL, backup faz parte do atendimento: antes de formatar ou atualizar o software, orientamos a preservação de fotos, arquivos e conversas." },
+      { q: "Memória cheia deixa o celular travando?", a: "Sim. Com o armazenamento praticamente cheio, o sistema não tem espaço para arquivos temporários e atualizações, e tudo fica mais lento. Liberar espaço é o primeiro teste — se não resolver, é caso de diagnóstico." },
+      { q: "Quanto custa o diagnóstico de celular lento?", a: "Na SUNCELL, o diagnóstico e o orçamento são 100% gratuitos e sem compromisso, e todos os serviços têm garantia real de 90 dias." }
+    ]
+  },
+  {
     slug: "troca-camera-celular-foto-embacada-curitiba",
     titulo: "Câmera do Celular Embaçada ou Tremendo: Troca de Câmera em Curitiba",
     resumo: "Foto embaçada, câmera tremendo, manchas na imagem ou câmera que não abre? Entenda as causas mais comuns e como a SUNCELL diagnostica e troca o módulo de câmera em Curitiba.",
