@@ -14,6 +14,98 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "troca-tampa-traseira-celular-curitiba",
+    titulo: "Tampa Traseira do Celular Trincada: Troca de Vidro Traseiro e Carcaça em Curitiba",
+    resumo: "A tampa traseira do celular trincou ou quebrou? Entenda os riscos de continuar usando, a diferença entre troca do vidro traseiro e da carcaça e como a SUNCELL faz o reparo em Curitiba.",
+    categoria: "Guia Tecnológico",
+    data: "2026-12-22",
+    tempoLeitura: "6 min de leitura",
+    autor: "Equipe Técnica SUNCELL",
+    imagem: "/assets/blog/troca-tampa-traseira-celular-curitiba.svg",
+    tags: ["Tampa Traseira", "Vidro Traseiro", "Carcaça", "Troca de Tampa", "Curitiba"],
+    conteudoHtml: `
+      <h2>Tampa traseira trincada é só estética?</h2>
+      <p>Não. A tampa traseira — o vidro ou a carcaça da parte de trás do celular — protege a bateria, a placa e os componentes internos contra poeira e umidade. Quando ela trinca ou quebra, o aparelho perde essa vedação, os cacos podem soltar fragmentos de vidro e uma nova queda tende a causar um dano bem maior do que causaria com a tampa inteira.</p>
+      <p>Além disso, em muitos modelos a tampa traseira participa do funcionamento do carregamento sem fio e do NFC. Tampa empenada, descolando ou com o vidro solto pode prejudicar essas funções e até pressionar a bateria.</p>
+      <h2>Sinais de que é hora de trocar a tampa traseira</h2>
+      <ul>
+        <li><strong>Trincas em teia de aranha</strong> após uma queda, mesmo que o celular continue funcionando.</li>
+        <li><strong>Cantos quebrados ou faltando pedaços</strong> do vidro traseiro.</li>
+        <li><strong>Tampa descolando ou levantada</strong> nas bordas — pode indicar bateria estufada por baixo, o que exige atenção imediata.</li>
+        <li><strong>Carregamento sem fio falhando</strong> depois da queda.</li>
+        <li><strong>Poeira ou umidade entrando</strong> pelas trincas, inclusive na lente da câmera.</li>
+      </ul>
+      <p>Se a tampa estiver levantada como se algo empurrasse de dentro para fora, não pressione de volta: pode ser a bateria estufada, e forçar a tampa pode danificar a tela e a placa. Leve o aparelho para diagnóstico o quanto antes.</p>
+      <h2>Vidro traseiro ou carcaça: qual troca o seu celular precisa?</h2>
+      <p>Depende do modelo e da extensão do dano. Em aparelhos com traseira de vidro colado, a troca pode ser só do vidro traseiro — em iPhones, a SUNCELL conta com a tecnologia a laser para remover o vidro traseiro com precisão, sem desmontar o aparelho inteiro. Quando o dano atinge a estrutura, as bordas ou os encaixes, a troca da carcaça completa é o caminho indicado. O diagnóstico gratuito define qual serviço resolve o seu caso, sem trocar peça além do necessário.</p>
+      <h2>Como é a troca de tampa traseira na SUNCELL</h2>
+      <ol>
+        <li><strong>Diagnóstico gratuito:</strong> avaliamos a tampa, a carcaça, a bateria e se a queda afetou tela, câmeras ou placa.</li>
+        <li><strong>Orçamento sem compromisso:</strong> você sabe antes se é troca de vidro traseiro ou de carcaça, e o valor exato para o seu modelo.</li>
+        <li><strong>Remoção segura da peça danificada:</strong> com as ferramentas adequadas para cada modelo, incluindo remoção a laser do vidro traseiro quando aplicável.</li>
+        <li><strong>Limpeza interna e vedação:</strong> retiramos fragmentos de vidro e poeira antes de fechar o aparelho.</li>
+        <li><strong>Testes finais:</strong> câmeras, carregamento com e sem fio, botões e encaixe da tampa conferidos antes da entrega.</li>
+      </ol>
+      <h2>Trocar a tampa traseira apaga meus dados?</h2>
+      <p>Não. A troca da tampa traseira ou da carcaça não apaga fotos, arquivos ou aplicativos. Como em qualquer manutenção, manter o backup em dia é sempre recomendado.</p>
+      <h2>Onde trocar a tampa traseira do celular em Curitiba?</h2>
+      <p>Leve o aparelho em uma de nossas duas unidades dentro do Mercado Goes: no Guaíra (Rua Maria Moscardi Fanini, 261) ou no Alto Boqueirão (R. Pastor Antônio Polito, 1805). O diagnóstico e o orçamento são 100% gratuitos e sem compromisso, todos os serviços têm garantia real de 90 dias e não é necessário agendamento. Ambas as unidades contam com estacionamento gratuito e segurança privada.</p>
+      <p>O valor exato depende do modelo do aparelho e da peça necessária, e é confirmado após o diagnóstico gratuito na loja. O pagamento pode ser feito em dinheiro, Pix ou parcelado nos principais cartões de crédito.</p>
+        `,
+    faqs: [
+      { q: "Posso continuar usando o celular com a tampa traseira trincada?", a: "Poder, pode, mas não é recomendado: a tampa trincada perde a vedação contra poeira e umidade, solta fragmentos de vidro e deixa bateria e placa expostas a um dano maior na próxima queda. Uma capinha segura por poucos dias, mas não substitui a troca." },
+      { q: "Qual a diferença entre trocar o vidro traseiro e trocar a carcaça?", a: "A troca do vidro traseiro substitui só o vidro de trás, indicada quando a estrutura está intacta — em iPhones, a SUNCELL usa tecnologia a laser para essa remoção. A troca de carcaça substitui a estrutura completa e é indicada quando há dano nas bordas, encaixes ou empenamento." },
+      { q: "Tampa traseira levantada é perigoso?", a: "Pode ser sinal de bateria estufada empurrando a tampa. Não pressione a tampa de volta nem continue carregando o aparelho por longos períodos: traga para o diagnóstico gratuito, pois bateria estufada precisa de troca." },
+      { q: "A troca da tampa traseira apaga meus dados?", a: "Não. A troca da tampa ou da carcaça não apaga fotos, arquivos ou aplicativos. Manter o backup em dia é sempre recomendado antes de qualquer manutenção." },
+      { q: "Quanto custa trocar a tampa traseira do celular?", a: "Depende do modelo e de ser troca de vidro traseiro ou de carcaça. Na SUNCELL, o diagnóstico e o orçamento são gratuitos e sem compromisso, e todos os serviços têm garantia real de 90 dias." }
+    ]
+  },
+  {
+    slug: "conserto-tablet-ipad-curitiba",
+    titulo: "Conserto de Tablet e iPad em Curitiba: Tela, Bateria e Placa — Guia Completo",
+    resumo: "Tablet ou iPad com tela quebrada, bateria fraca, que não carrega ou não liga? Veja os defeitos mais comuns, o que dá para consertar e como a SUNCELL atende tablets em Curitiba.",
+    categoria: "Guia Tecnológico",
+    data: "2026-12-22",
+    tempoLeitura: "6 min de leitura",
+    autor: "Equipe Técnica SUNCELL",
+    imagem: "/assets/blog/conserto-tablet-ipad-curitiba.svg",
+    tags: ["Tablet", "iPad", "Conserto de Tablet", "Troca de Tela", "Curitiba"],
+    conteudoHtml: `
+      <h2>Tablet e iPad também têm conserto</h2>
+      <p>Muita gente guarda o tablet quebrado na gaveta achando que não vale a pena consertar — ou que nem existe assistência para ele. Existe: a SUNCELL conserta tablets e iPads com a mesma estrutura usada nos celulares, incluindo troca de tela, troca de bateria, conector de carga e reparo de placa com microssoldagem.</p>
+      <p>Para quem usa o tablet para estudar, trabalhar, atender clientes ou entreter as crianças, o conserto costuma devolver o aparelho ao uso por uma fração do caminho de comprar outro — e o diagnóstico é gratuito, então você só decide depois de saber o que o aparelho precisa.</p>
+      <h2>Defeitos mais comuns em tablets e iPads</h2>
+      <ul>
+        <li><strong>Tela quebrada ou touch falhando:</strong> o defeito número um, geralmente após queda — às vezes o vidro trinca mas o toque segue funcionando, às vezes o touch para de responder em partes da tela.</li>
+        <li><strong>Bateria fraca ou estufada:</strong> tablet que desliga com carga no visor, dura poucas horas ou está levantando a tela.</li>
+        <li><strong>Não carrega:</strong> conector de carga com mau contato, sujeira ou dano interno.</li>
+        <li><strong>Não liga:</strong> pode ser bateria, conector, botão ou placa — só o diagnóstico separa uma causa da outra.</li>
+        <li><strong>Lentidão e travamentos:</strong> armazenamento cheio, sistema desatualizado ou bateria desgastada.</li>
+        <li><strong>Danos por líquido:</strong> tablet que caiu na água ou pegou umidade precisa de desoxidação, sem tentar ligar antes.</li>
+      </ul>
+      <h2>Vale a pena consertar o tablet ou comprar outro?</h2>
+      <p>Depende do defeito e do uso que você faz do aparelho. Tela, bateria e conector de carga são reparos pontuais: trocada a peça, o tablet volta a funcionar como antes. Quando o dano é de placa, o laboratório de microssoldagem da SUNCELL permite reparar o componente com defeito em muitos casos, em vez de condenar o aparelho. A decisão fica fácil com o orçamento em mãos: o diagnóstico e o orçamento são gratuitos e sem compromisso.</p>
+      <h2>Como é o conserto de tablet e iPad na SUNCELL</h2>
+      <ol>
+        <li><strong>Diagnóstico gratuito:</strong> testamos tela, touch, bateria, carregamento e placa para encontrar a causa real do defeito.</li>
+        <li><strong>Orçamento sem compromisso:</strong> você aprova o serviço sabendo a peça necessária e o valor para o seu modelo.</li>
+        <li><strong>Reparo em bancada antiestática:</strong> troca da peça ou reparo de placa com microssoldagem, conforme o diagnóstico.</li>
+        <li><strong>Testes finais:</strong> touch em toda a tela, Wi-Fi, câmeras, som, carregamento e botões conferidos antes da entrega.</li>
+      </ol>
+      <p>O atendimento cobre iPads e tablets das marcas que a SUNCELL já trabalha nos celulares, como Apple, Samsung e Xiaomi, entre outras. Na dúvida sobre o seu modelo, passe em uma das lojas ou chame no WhatsApp: a avaliação é gratuita.</p>
+      <h2>Onde consertar tablet e iPad em Curitiba?</h2>
+      <p>Traga o aparelho para uma de nossas duas unidades dentro do Mercado Goes: no Guaíra (Rua Maria Moscardi Fanini, 261) ou no Alto Boqueirão (R. Pastor Antônio Polito, 1805). O diagnóstico e o orçamento são 100% gratuitos e sem compromisso, todos os serviços têm garantia real de 90 dias e não é necessário agendamento. Ambas as unidades contam com estacionamento gratuito e segurança privada.</p>
+      <p>O valor exato depende do modelo e da peça necessária, e é confirmado após o diagnóstico gratuito na loja. O pagamento pode ser feito em dinheiro, Pix ou parcelado nos principais cartões de crédito.</p>
+        `,
+    faqs: [
+      { q: "A SUNCELL conserta iPad e tablets de quais marcas?", a: "Consertamos iPads e tablets das marcas que já atendemos nos celulares, como Apple, Samsung e Xiaomi, entre outras. Para confirmar o seu modelo, passe em uma das lojas ou chame no WhatsApp — o diagnóstico é gratuito." },
+      { q: "Tela de tablet quebrada tem conserto?", a: "Tem. A troca de tela ou do conjunto de touch é o reparo mais comum em tablets e iPads. O diagnóstico confirma se o dano é só no vidro/touch ou se atingiu também o display." },
+      { q: "Tablet que não carrega é bateria ou conector?", a: "Pode ser um dos dois — ou sujeira no conector. O diagnóstico gratuito testa carregamento, bateria e conector para indicar a peça certa, sem trocar o que não precisa." },
+      { q: "Vale a pena consertar um tablet antigo?", a: "Para defeitos pontuais como tela, bateria e conector, geralmente vale: o aparelho volta ao uso normal. O orçamento gratuito e sem compromisso mostra o valor exato para você decidir com o número na mão." },
+      { q: "Quanto custa consertar um tablet ou iPad?", a: "Depende do modelo e da peça necessária. Na SUNCELL, o diagnóstico e o orçamento são 100% gratuitos e sem compromisso, e todos os serviços têm garantia real de 90 dias." }
+    ]
+  },
+  {
     slug: "celular-sem-som-alto-falante-microfone-curitiba",
     titulo: "Celular Sem Som: Alto-Falante e Microfone com Defeito — Diagnóstico em Curitiba",
     resumo: "Celular sem som na ligação, áudio chiando, microfone que ninguém escuta ou alto-falante estourado? Entenda as causas e como a SUNCELL diagnostica e repara o áudio do celular em Curitiba.",
