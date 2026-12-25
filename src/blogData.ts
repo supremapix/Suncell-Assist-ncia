@@ -14,6 +14,106 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "celular-sem-vibrar-botoes-falhando-curitiba",
+    titulo: "Celular Sem Vibrar e Botões Falhando: Causas e Conserto em Curitiba",
+    resumo: "O celular parou de vibrar, o botão de volume não responde ou o botão de ligar está afundado? Entenda as causas mais comuns, o que dá para consertar e como a SUNCELL resolve em Curitiba.",
+    categoria: "Guia Tecnológico",
+    data: "2026-12-25",
+    tempoLeitura: "6 min de leitura",
+    autor: "Equipe Técnica SUNCELL",
+    imagem: "/assets/blog/celular-sem-vibrar-botoes-falhando-curitiba.svg",
+    tags: ["Botões", "Vibração", "Botão Power", "Volume", "Curitiba"],
+    conteudoHtml: `
+      <h2>Botão falhando e celular sem vibrar: defeito pequeno, incômodo grande</h2>
+      <p>Botões e vibração parecem detalhes, mas fazem parte do uso o dia todo: é o botão de ligar que acende a tela, o volume que você ajusta sem olhar e a vibração que avisa da ligação no bolso ou na reunião. Quando um deles falha, o celular continua "funcionando" — mas usar o aparelho vira um exercício de paciência, e o defeito costuma piorar com o tempo.</p>
+      <p>A boa notícia: na maioria dos casos, trata-se de reparo pontual de um componente — o botão, o cabo flex que o liga à placa ou o motor de vibração — e não de condenação do aparelho. O diagnóstico gratuito separa uma causa da outra antes de qualquer troca.</p>
+      <h2>Sinais de que os botões ou a vibração precisam de reparo</h2>
+      <ul>
+        <li><strong>Botão de ligar afundado ou sem o "clique":</strong> você aperta e nada acontece, ou precisa apertar várias vezes.</li>
+        <li><strong>Volume que não responde</strong> ou sobe e desce sozinho, como se o botão estivesse pressionado.</li>
+        <li><strong>Celular não vibra</strong> em ligações e notificações, mesmo com a vibração ativada nas configurações.</li>
+        <li><strong>Vibração fraca ou com ruído estranho</strong>, como um zumbido metálico dentro do aparelho.</li>
+        <li><strong>Botão solto ou caído</strong> após uma queda.</li>
+      </ul>
+      <h2>Quais são as causas mais comuns?</h2>
+      <p><strong>Desgaste do botão ou do cabo flex:</strong> os botões se ligam à placa por um cabo flex fino. Com o uso e o tempo, o contato desgasta, o flex trinca ou o botão perde a mola do clique.</p>
+      <p><strong>Queda ou pressão:</strong> uma queda pode afundar o botão na carcaça, quebrar o suporte interno ou soltar o conector do flex — às vezes a tela nem trinca, mas o botão para.</p>
+      <p><strong>Motor de vibração queimado ou solto:</strong> a vibração é gerada por um motorzinho interno. Ele pode queimar, travar ou se soltar dos contatos após uma queda, o que explica a vibração fraca ou com ruído.</p>
+      <p><strong>Oxidação:</strong> umidade e contato com líquidos oxidam os contatos de botões e do motor de vibração. Nesses casos, o reparo pode envolver limpeza ou desoxidação antes da troca de peças.</p>
+      <h2>Configuração ou defeito? Um teste rápido</h2>
+      <p>Antes de concluir que é defeito, confira: a vibração está ativada nas configurações de som e nas notificações? O modo "Não Perturbe" ou o modo silencioso total estão desligados? Reiniciar o aparelho também descarta uma falha momentânea de software. Se mesmo assim o celular não vibra — ou se o problema é no botão físico, que afundou ou perdeu o clique — é defeito de hardware e precisa de bancada.</p>
+      <h2>Como é o conserto de botões e vibração na SUNCELL</h2>
+      <ol>
+        <li><strong>Diagnóstico gratuito:</strong> testamos botões, cabo flex, motor de vibração e contatos para encontrar a causa real.</li>
+        <li><strong>Orçamento sem compromisso:</strong> você sabe antes qual peça precisa de troca e o valor exato para o seu modelo.</li>
+        <li><strong>Troca do componente:</strong> botão, flex ou motor de vibração substituídos, com limpeza dos contatos quando há oxidação.</li>
+        <li><strong>Testes finais:</strong> clique e resposta de todos os botões, vibração em ligação e notificações e carregamento conferidos antes da entrega.</li>
+      </ol>
+      <h2>O conserto apaga meus dados?</h2>
+      <p>Não. A troca de botões, do cabo flex ou do motor de vibração não apaga fotos, arquivos ou aplicativos. Como em qualquer manutenção, manter o backup em dia é sempre recomendado.</p>
+      <h2>Onde consertar botões e vibração do celular em Curitiba?</h2>
+      <p>Leve o aparelho em uma de nossas duas unidades dentro do Mercado Goes: no Guaíra (Rua Maria Moscardi Fanini, 261) ou no Alto Boqueirão (R. Pastor Antônio Polito, 1805). O diagnóstico e o orçamento são 100% gratuitos e sem compromisso, todos os serviços têm garantia real de 90 dias e não é necessário agendamento. Ambas as unidades contam com estacionamento gratuito e segurança privada.</p>
+      <p>O valor exato depende do modelo do aparelho e da peça necessária, e é confirmado após o diagnóstico gratuito na loja. O pagamento pode ser feito em dinheiro, Pix ou parcelado nos principais cartões de crédito.</p>
+        `,
+    faqs: [
+      { q: "Celular parou de vibrar: é defeito ou configuração?", a: "Primeiro confira se a vibração está ativada nas configurações de som e se o modo Não Perturbe está desligado, e reinicie o aparelho. Se continuar sem vibrar, a causa provável é o motor de vibração ou seus contatos — o diagnóstico gratuito confirma." },
+      { q: "Botão de volume sobe e desce sozinho: o que pode ser?", a: "Geralmente é o botão ou o cabo flex com mau contato, fazendo o aparelho interpretar pressões que você não fez. A troca do botão ou do flex resolve, após o diagnóstico confirmar a peça com defeito." },
+      { q: "Botão de ligar afundado tem conserto?", a: "Tem. Pode ser o botão, o suporte interno ou o cabo flex danificado, muitas vezes após uma queda. O diagnóstico mostra qual componente trocar — é um reparo pontual, sem trocar outras peças." },
+      { q: "A troca de botões apaga meus dados?", a: "Não. A troca de botões, do cabo flex ou do motor de vibração não apaga fotos, arquivos ou aplicativos. Manter o backup em dia é sempre recomendado antes de qualquer manutenção." },
+      { q: "Quanto custa consertar o botão ou a vibração do celular?", a: "Depende do modelo e da peça necessária. Na SUNCELL, o diagnóstico e o orçamento são 100% gratuitos e sem compromisso, e todos os serviços têm garantia real de 90 dias." }
+    ]
+  },
+  {
+    slug: "iphone-tela-verde-branca-o-que-fazer-curitiba",
+    titulo: "iPhone com Tela Verde ou Branca: Causas, o Que Fazer e Conserto em Curitiba",
+    resumo: "A tela do iPhone ficou verde, branca ou com linhas do nada? Entenda as causas mais comuns — display, conector e placa —, o que tentar antes e como a SUNCELL resolve em Curitiba.",
+    categoria: "Guia de Emergência",
+    data: "2026-12-25",
+    tempoLeitura: "6 min de leitura",
+    autor: "Equipe Técnica SUNCELL",
+    imagem: "/assets/blog/iphone-tela-verde-branca-o-que-fazer-curitiba.svg",
+    tags: ["iPhone", "Tela Verde", "Tela Branca", "Display", "Curitiba"],
+    conteudoHtml: `
+      <h2>A tela do iPhone ficou verde ou branca de repente: e agora?</h2>
+      <p>É um dos defeitos que mais assustam: o iPhone estava normal e, de repente, a tela fica toda verde, toda branca, esverdeada nas bordas ou cheia de linhas — às vezes depois de uma queda, às vezes sem nenhum motivo aparente, até mesmo durante uma atualização do sistema.</p>
+      <p>Apesar do susto, em muitos casos o aparelho continua vivo por trás da tela: ele vibra, toca e recebe ligações. O defeito costuma estar no display, na conexão entre a tela e a placa ou, em casos específicos, na própria placa — e cada causa pede um reparo diferente. Por isso o diagnóstico vem antes de qualquer troca.</p>
+      <h2>Causas mais comuns da tela verde ou branca no iPhone</h2>
+      <ul>
+        <li><strong>Display danificado:</strong> quedas e pressão podem danificar o painel por dentro, mesmo sem trinca visível no vidro. O sintoma clássico é a tela verde, branca ou com linhas verticais.</li>
+        <li><strong>Conector da tela solto ou oxidado:</strong> um impacto pode soltar parcialmente o conector do display; umidade e líquidos oxidam os contatos e geram imagem esverdeada ou falha total de imagem.</li>
+        <li><strong>Falha após atualização:</strong> alguns aparelhos apresentam a tela esverdeada ou branca logo após atualizar o sistema — nesses casos, vale descartar software antes de abrir o aparelho.</li>
+        <li><strong>Defeito de placa:</strong> quando nem com outro display a imagem normaliza, a causa pode estar em componentes da placa, reparáveis com microssoldagem no laboratório.</li>
+      </ul>
+      <h2>O que tentar antes de levar para a assistência</h2>
+      <ol>
+        <li><strong>Force a reinicialização</strong> do iPhone (a combinação de botões varia por modelo): descarta travamento de software e, em falhas após atualização, pode normalizar a imagem.</li>
+        <li><strong>Deixe a bateria descarregar por completo e recarregue</strong>, se a reinicialização forçada não for possível — alguns aparelhos voltam a responder depois do ciclo completo.</li>
+        <li><strong>Não pressione a tela nem tente "encaixar" nada:</strong> pressionar um display danificado pode espalhar o defeito e encarecer o reparo.</li>
+        <li><strong>Se caiu na água ou pegou umidade, não ligue nem carregue:</strong> traga para desoxidação o quanto antes.</li>
+      </ol>
+      <p>Se a tela continuar verde ou branca depois dessas tentativas, o defeito é de hardware e precisa de bancada.</p>
+      <h2>Como é o conserto na SUNCELL</h2>
+      <ol>
+        <li><strong>Diagnóstico gratuito:</strong> testamos o seu display, os conectores e, quando necessário, um display de teste para separar defeito de tela de defeito de placa.</li>
+        <li><strong>Orçamento sem compromisso:</strong> você aprova o serviço sabendo a causa e o valor exato para o seu modelo.</li>
+        <li><strong>Reparo direcionado:</strong> reconexão e limpeza de contatos, troca do display ou reparo de placa com microssoldagem, conforme o diagnóstico — sem trocar peça além do necessário.</li>
+        <li><strong>Testes finais:</strong> imagem, brilho, touch, Face ID e sensores conferidos antes da entrega.</li>
+      </ol>
+      <h2>Trocar a tela apaga meus dados?</h2>
+      <p>Não. A troca do display ou o reparo de conexão não apaga fotos, arquivos ou aplicativos. Se o aparelho não liga ou não dá imagem, o diagnóstico avalia também a integridade dos dados — e manter o backup em dia é sempre recomendado.</p>
+      <h2>Onde consertar iPhone com tela verde ou branca em Curitiba?</h2>
+      <p>Traga o aparelho para uma de nossas duas unidades dentro do Mercado Goes: no Guaíra (Rua Maria Moscardi Fanini, 261) ou no Alto Boqueirão (R. Pastor Antônio Polito, 1805). O diagnóstico e o orçamento são 100% gratuitos e sem compromisso, todos os serviços têm garantia real de 90 dias e não é necessário agendamento. Ambas as unidades contam com estacionamento gratuito e segurança privada.</p>
+      <p>O valor exato depende do modelo do iPhone e da causa do defeito, e é confirmado após o diagnóstico gratuito na loja. O pagamento pode ser feito em dinheiro, Pix ou parcelado nos principais cartões de crédito.</p>
+        `,
+    faqs: [
+      { q: "iPhone com tela verde tem conserto ou precisa trocar o aparelho?", a: "Na maioria dos casos tem conserto: a causa costuma ser o display, o conector da tela ou, em casos específicos, a placa — todos reparáveis. O diagnóstico gratuito com display de teste mostra qual é a causa antes de qualquer troca." },
+      { q: "A tela ficou verde depois da atualização do iOS. É defeito?", a: "Pode ser falha de software da atualização ou defeito de display que coincidiu com ela. Force a reinicialização do aparelho; se a imagem não normalizar, traga para o diagnóstico gratuito descartar hardware." },
+      { q: "Tela branca ou verde sem queda: o que pode ser?", a: "Display pode falhar sem queda, por desgaste interno, pressão no bolso ou bolsa, umidade nos contatos ou defeito de placa. Só o diagnóstico com testes separa uma causa da outra." },
+      { q: "Trocar a tela do iPhone apaga meus dados?", a: "Não. A troca do display não apaga fotos, arquivos ou aplicativos. Manter o backup em dia é sempre recomendado antes de qualquer manutenção." },
+      { q: "Quanto custa consertar a tela verde ou branca do iPhone?", a: "Depende do modelo e de a causa ser display, conector ou placa. Na SUNCELL, o diagnóstico e o orçamento são 100% gratuitos e sem compromisso, e todos os serviços têm garantia real de 90 dias." }
+    ]
+  },
+  {
     slug: "troca-tampa-traseira-celular-curitiba",
     titulo: "Tampa Traseira do Celular Trincada: Troca de Vidro Traseiro e Carcaça em Curitiba",
     resumo: "A tampa traseira do celular trincou ou quebrou? Entenda os riscos de continuar usando, a diferença entre troca do vidro traseiro e da carcaça e como a SUNCELL faz o reparo em Curitiba.",

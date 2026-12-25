@@ -803,7 +803,7 @@ async function runPrerender() {
   // Blog Hub e Artigos
   sitemapXml += `  <url>
     <loc>${APP_URL}/blog</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>\n`;
@@ -822,6 +822,8 @@ async function runPrerender() {
     "celular-travando-lento-memoria-software-curitiba": "2026-12-18",
     "troca-tampa-traseira-celular-curitiba": "2026-12-22",
     "conserto-tablet-ipad-curitiba": "2026-12-22",
+    "celular-sem-vibrar-botoes-falhando-curitiba": "2026-12-25",
+    "iphone-tela-verde-branca-o-que-fazer-curitiba": "2026-12-25",
   };
   BLOG_POSTS.forEach((b) => {
     const lastmod = BLOG_LASTMOD[b.slug] ? `\n    <lastmod>${BLOG_LASTMOD[b.slug]}</lastmod>` : "";
