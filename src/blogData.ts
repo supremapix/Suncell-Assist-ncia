@@ -14,6 +14,103 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "conserto-apple-watch-curitiba",
+    titulo: "Conserto de Apple Watch em Curitiba: Tela, Bateria e Coroa — Guia Completo",
+    resumo: "O Apple Watch trincou, a bateria não dura ou a coroa travou? Entenda os reparos mais comuns, o que dá para consertar e como a SUNCELL resolve em Curitiba.",
+    categoria: "Guia Tecnológico",
+    data: "2026-12-29",
+    tempoLeitura: "6 min de leitura",
+    autor: "Equipe Técnica SUNCELL",
+    imagem: "/assets/blog/conserto-apple-watch-curitiba.svg",
+    tags: ["Apple Watch", "Smartwatch", "Tela", "Bateria", "Curitiba"],
+    conteudoHtml: `
+      <h2>Apple Watch quebrou: precisa trocar o relógio ou tem conserto?</h2>
+      <p>O Apple Watch virou extensão do iPhone: recebe ligações, mede treino, acompanha sono e saúde. Quando a tela trinca numa batida, a bateria passa a durar poucas horas ou a coroa digital trava, muita gente acha que só resta comprar outro — mas, na maioria dos casos, o defeito é de um componente específico e tem reparo pontual.</p>
+      <p>A SUNCELL faz conserto de Apple Watch no laboratório próprio, com diagnóstico gratuito antes de qualquer troca: tela, bateria, botões e placa são avaliados separadamente, e você aprova o orçamento sabendo exatamente qual peça precisa de reparo.</p>
+      <h2>Reparos mais comuns de Apple Watch</h2>
+      <ul>
+        <li><strong>Troca de tela/vidro:</strong> trincas por queda ou batida, manchas, linhas ou touch que não responde em parte da tela.</li>
+        <li><strong>Troca de bateria:</strong> bateria que dura poucas horas, relógio desligando antes do fim do dia ou tampa traseira levantando por bateria estufada — sinal de troca urgente.</li>
+        <li><strong>Coroa digital e botão lateral falhando:</strong> coroa que não gira, gira travando ou não responde ao toque; botão lateral afundado ou sem clique.</li>
+        <li><strong>Relógio que não liga ou não carrega:</strong> pode ser bateria, base de carregamento interna, conector ou placa — o diagnóstico separa a causa.</li>
+        <li><strong>Danos por água:</strong> mesmo nos modelos resistentes à água, vedações envelhecem; após contato com líquidos e falhas, a avaliação e a limpeza interna/desoxidação são o primeiro passo.</li>
+      </ul>
+      <h2>Bateria estufada no Apple Watch: atenção redobrada</h2>
+      <p>Se a tela do Apple Watch começou a levantar, descolar nas bordas ou o relógio ficou com a tampa traseira solta, a causa provável é bateria estufada. Não pressione a tela de volta nem continue usando o relógio no pulso: traga para a troca da bateria o quanto antes, porque a pressão interna pode quebrar o display e transformar um reparo de bateria em reparo de tela também.</p>
+      <h2>Como é o conserto do Apple Watch na SUNCELL</h2>
+      <ol>
+        <li><strong>Diagnóstico gratuito:</strong> testamos tela, touch, bateria, coroa, botões, carregamento e sensores para encontrar a causa real.</li>
+        <li><strong>Orçamento sem compromisso:</strong> você sabe antes qual peça precisa de troca e o valor exato para o seu modelo e tamanho de caixa.</li>
+        <li><strong>Reparo no laboratório:</strong> troca do componente com ferramentas de precisão próprias para smartwatch, um aparelho pequeno e delicado.</li>
+        <li><strong>Testes finais:</strong> touch, coroa, botão lateral, carregamento, sensores e pareamento com o iPhone conferidos antes da entrega.</li>
+      </ol>
+      <h2>O conserto apaga meus dados e configurações?</h2>
+      <p>A troca de tela, bateria ou botões não apaga, por si só, dados e configurações do relógio. Em reparos de placa ou quando o aparelho não liga, o diagnóstico avalia a situação antes — e manter o iPhone com backup em dia mantém também o Apple Watch protegido.</p>
+      <h2>Onde consertar Apple Watch em Curitiba?</h2>
+      <p>Leve o relógio em uma de nossas duas unidades dentro do Mercado Goes: no Guaíra (Rua Maria Moscardi Fanini, 261) ou no Alto Boqueirão (R. Pastor Antônio Polito, 1805). O diagnóstico e o orçamento são 100% gratuitos e sem compromisso, todos os serviços têm garantia real de 90 dias e não é necessário agendamento. Ambas as unidades contam com estacionamento gratuito e segurança privada.</p>
+      <p>O valor exato depende do modelo do Apple Watch e da peça necessária, e é confirmado após o diagnóstico gratuito na loja. O pagamento pode ser feito em dinheiro, Pix ou parcelado nos principais cartões de crédito.</p>
+        `,
+    faqs: [
+      { q: "Apple Watch com a tela trincada tem conserto?", a: "Tem. A troca da tela/vidro é um dos reparos mais comuns e resolve trincas, manchas e falhas de touch causadas pela quebra. O diagnóstico gratuito confirma se o defeito é só na tela ou se há outro componente afetado." },
+      { q: "A tela do Apple Watch levantou: o que pode ser?", a: "Geralmente é bateria estufada pressionando a tela por dentro. Não pressione a tela de volta nem continue usando no pulso: traga para a troca da bateria o quanto antes para não danificar também o display." },
+      { q: "Bateria do Apple Watch dura poucas horas: precisa trocar?", a: "Com o desgaste natural, a bateria perde autonomia. Se o relógio desliga antes do fim do dia mesmo com uso normal, a troca da bateria costuma resolver — o diagnóstico confirma o estado dela antes da troca." },
+      { q: "Apple Watch molhou e parou de funcionar: tem jeito?", a: "Pode ter. Mesmo modelos resistentes à água perdem vedação com o tempo. Não tente carregar o relógio molhado e traga para avaliação e limpeza/desoxidação o quanto antes — quanto mais rápido, maiores as chances de recuperação." },
+      { q: "Quanto custa consertar o Apple Watch?", a: "Depende do modelo, do tamanho da caixa e da peça necessária. Na SUNCELL, o diagnóstico e o orçamento são 100% gratuitos e sem compromisso, e todos os serviços têm garantia real de 90 dias." }
+    ]
+  },
+  {
+    slug: "celular-toque-fantasma-touch-falhando-curitiba",
+    titulo: "Celular com Toque Fantasma ou Touch Falhando: Causas e Conserto em Curitiba",
+    resumo: "A tela do celular toca sozinha, abre aplicativos sem você encostar ou parou de responder em uma faixa? Entenda as causas do toque fantasma e como a SUNCELL resolve em Curitiba.",
+    categoria: "Guia de Emergência",
+    data: "2026-12-29",
+    tempoLeitura: "6 min de leitura",
+    autor: "Equipe Técnica SUNCELL",
+    imagem: "/assets/blog/celular-toque-fantasma-touch-falhando-curitiba.svg",
+    tags: ["Toque Fantasma", "Touch", "Tela", "Display", "Curitiba"],
+    conteudoHtml: `
+      <h2>A tela toca sozinha ou não responde: o que é o toque fantasma?</h2>
+      <p>Toque fantasma é quando o celular age como se alguém estivesse tocando na tela: aplicativos abrem sozinhos, o texto digita letras que você não apertou, a tela rola sem comando. O problema irmão é o touch falhando: uma faixa da tela não responde, o toque atrasa ou só funciona em parte do display.</p>
+      <p>Os dois sintomas têm causas parecidas — e nem sempre a culpa é da tela. Carregador inadequado, película mal aplicada, umidade e até bateria estufada podem gerar toque fantasma. Por isso, o diagnóstico vem antes de trocar qualquer peça.</p>
+      <h2>Causas mais comuns do toque fantasma e do touch falhando</h2>
+      <ul>
+        <li><strong>Display danificado por dentro:</strong> quedas podem danificar a camada sensível ao toque sem trincar o vidro — o sintoma aparece dias depois, com toques aleatórios ou faixas mortas.</li>
+        <li><strong>Carregador ou cabo de baixa qualidade:</strong> interferência elétrica de carregadores paralelos pode fazer a tela tocar sozinha justamente enquanto carrega. Se o problema só aparece na tomada, desconfie do carregador.</li>
+        <li><strong>Película ou capa pressionando a tela:</strong> película mal aplicada, com bolha nas bordas, ou capa apertando o display pode gerar toques indevidos.</li>
+        <li><strong>Umidade e oxidação:</strong> suor, chuva ou vapor do banheiro oxidam o conector da tela e geram toques fantasma intermitentes.</li>
+        <li><strong>Bateria estufada:</strong> a bateria inchada pressiona o display por dentro e causa toques aleatórios, manchas e faixas sem resposta — nesse caso, a troca da bateria é urgente.</li>
+        <li><strong>Falha de software:</strong> após uma atualização ou com o sistema travado, o touch pode falhar de forma geral — vale descartar software antes de abrir o aparelho.</li>
+      </ul>
+      <h2>O que testar antes de levar para a assistência</h2>
+      <ol>
+        <li><strong>Retire película e capa</strong> e teste a tela limpa, sem nada pressionando o display.</li>
+        <li><strong>Troque o carregador:</strong> se o toque fantasma só acontece carregando, teste com um carregador e cabo de qualidade.</li>
+        <li><strong>Reinicie o aparelho:</strong> descarta travamento momentâneo de software.</li>
+        <li><strong>Observe o padrão:</strong> é numa faixa específica da tela? Só quando esquenta? Só carregando? Essa informação acelera o diagnóstico na bancada.</li>
+      </ol>
+      <p>Se o problema continuar depois desses testes — ou se houver faixa da tela sem resposta — o defeito é de hardware e precisa de bancada.</p>
+      <h2>Como é o conserto na SUNCELL</h2>
+      <ol>
+        <li><strong>Diagnóstico gratuito:</strong> testamos o touch em toda a superfície da tela, o conector do display, a bateria e, quando necessário, um display de teste para separar defeito de tela de defeito de placa.</li>
+        <li><strong>Orçamento sem compromisso:</strong> você aprova o serviço sabendo a causa e o valor exato para o seu modelo.</li>
+        <li><strong>Reparo direcionado:</strong> limpeza e reconexão de contatos, troca da bateria estufada ou troca do display, conforme o diagnóstico — sem trocar peça além do necessário.</li>
+        <li><strong>Testes finais:</strong> toque conferido em toda a tela, digitação, gestos e carregamento testados antes da entrega.</li>
+      </ol>
+      <h2>Trocar a tela apaga meus dados?</h2>
+      <p>Não. A troca do display ou da bateria não apaga fotos, arquivos ou aplicativos. Como em qualquer manutenção, manter o backup em dia é sempre recomendado.</p>
+      <h2>Onde consertar toque fantasma e touch falhando em Curitiba?</h2>
+      <p>Leve o aparelho em uma de nossas duas unidades dentro do Mercado Goes: no Guaíra (Rua Maria Moscardi Fanini, 261) ou no Alto Boqueirão (R. Pastor Antônio Polito, 1805). O diagnóstico e o orçamento são 100% gratuitos e sem compromisso, todos os serviços têm garantia real de 90 dias e não é necessário agendamento. Ambas as unidades contam com estacionamento gratuito e segurança privada.</p>
+      <p>O valor exato depende do modelo do aparelho e da causa do defeito, e é confirmado após o diagnóstico gratuito na loja. O pagamento pode ser feito em dinheiro, Pix ou parcelado nos principais cartões de crédito.</p>
+        `,
+    faqs: [
+      { q: "O que causa toque fantasma no celular?", a: "As causas mais comuns são display danificado por dentro após queda, carregador de baixa qualidade gerando interferência, película mal aplicada, umidade no conector da tela e bateria estufada pressionando o display. O diagnóstico gratuito separa uma causa da outra." },
+      { q: "Toque fantasma só acontece quando o celular está carregando: o que é?", a: "Provavelmente interferência do carregador ou do cabo. Teste com um carregador e cabo de qualidade; se o problema sumir fora da tomada, não é defeito da tela. Se continuar, traga para o diagnóstico." },
+      { q: "Uma faixa da tela parou de responder ao toque: precisa trocar a tela?", a: "Na maioria dos casos, faixa morta é defeito na camada de toque do display e a troca da tela resolve. Antes, o diagnóstico com display de teste confirma se a causa é a tela, o conector ou a placa." },
+      { q: "Bateria estufada pode causar toque fantasma?", a: "Pode. A bateria inchada pressiona o display por dentro e gera toques aleatórios, manchas e faixas sem resposta. Nesse caso, a troca da bateria é urgente, antes que ela danifique a tela." },
+      { q: "Quanto custa consertar o toque fantasma do celular?", a: "Depende do modelo e de a causa ser tela, bateria, conector ou placa. Na SUNCELL, o diagnóstico e o orçamento são 100% gratuitos e sem compromisso, e todos os serviços têm garantia real de 90 dias." }
+    ]
+  },
+  {
     slug: "celular-sem-vibrar-botoes-falhando-curitiba",
     titulo: "Celular Sem Vibrar e Botões Falhando: Causas e Conserto em Curitiba",
     resumo: "O celular parou de vibrar, o botão de volume não responde ou o botão de ligar está afundado? Entenda as causas mais comuns, o que dá para consertar e como a SUNCELL resolve em Curitiba.",
