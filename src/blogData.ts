@@ -14,6 +14,103 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "conserto-macbook-curitiba",
+    titulo: "Conserto de MacBook em Curitiba: Tela, Bateria, Teclado e Placa — Guia Completo",
+    resumo: "MacBook que não liga, bateria estufada, tela com linhas ou teclado falhando? Entenda os reparos mais comuns de MacBook, o que dá para consertar e como a SUNCELL resolve em Curitiba.",
+    categoria: "Guia Tecnológico",
+    data: "2027-01-01",
+    tempoLeitura: "6 min de leitura",
+    autor: "Equipe Técnica SUNCELL",
+    imagem: "/assets/blog/conserto-macbook-curitiba.svg",
+    tags: ["MacBook", "Apple", "Notebook", "Placa", "Curitiba"],
+    conteudoHtml: `
+      <h2>MacBook deu problema: precisa trocar de notebook ou tem conserto?</h2>
+      <p>O MacBook é ferramenta de trabalho e estudo para muita gente: quando ele não liga, a tela fica com linhas, a bateria dura poucas horas ou o teclado começa a falhar, a rotina inteira trava junto. A boa notícia é que, na maioria dos casos, o defeito está em um componente específico — tela, bateria, teclado, armazenamento ou placa — e tem reparo pontual, sem precisar trocar de máquina.</p>
+      <p>A SUNCELL faz conserto de MacBook no laboratório próprio, dentro do atendimento especializado Apple que já atende iPhone, iPad e Apple Watch: o diagnóstico é gratuito antes de qualquer troca, e você aprova o orçamento sabendo exatamente qual peça precisa de reparo.</p>
+      <h2>Reparos mais comuns de MacBook</h2>
+      <ul>
+        <li><strong>MacBook que não liga ou não carrega:</strong> pode ser bateria, carregador/conector de carga, circuito de energia ou placa — o diagnóstico separa a causa antes de trocar qualquer peça.</li>
+        <li><strong>Troca de bateria:</strong> autonomia de poucas horas, desligamento com carga aparente ou tampa/base levantando por bateria estufada — sinal de troca urgente, porque a pressão interna pode danificar teclado, trackpad e carcaça.</li>
+        <li><strong>Tela com linhas, manchas ou sem imagem:</strong> defeito no display, no cabo flex da tela ou na saída de vídeo da placa; o teste com monitor externo ajuda a separar tela de placa.</li>
+        <li><strong>Teclado ou trackpad falhando:</strong> teclas que não respondem, digitam sozinhas ou trackpad que não clica — pode ser o próprio componente, o cabo flex ou reflexo de bateria estufada pressionando por dentro.</li>
+        <li><strong>Lentidão e travamentos:</strong> sistema pesado, armazenamento cheio ou no limite e componentes envelhecidos deixam o MacBook lento; a avaliação indica se é caso de manutenção de software, de armazenamento ou de hardware.</li>
+        <li><strong>Danos por líquido:</strong> café, água ou qualquer líquido no teclado pede desligar o aparelho, não tentar carregar e levar para avaliação e limpeza interna/desoxidação o quanto antes.</li>
+      </ul>
+      <h2>Bateria estufada no MacBook: não force a tampa nem o trackpad</h2>
+      <p>Se o MacBook ficou com a base levantada, o trackpad duro ou sem clique, ou o teclado passou a falhar em sequência, a causa provável é bateria estufada. Não pressione a carcaça de volta nem continue usando a máquina na tomada por dias: traga para a troca da bateria o quanto antes, porque a pressão interna pode transformar um reparo de bateria em reparo de teclado, trackpad e carcaça também.</p>
+      <h2>Como é o conserto do MacBook na SUNCELL</h2>
+      <ol>
+        <li><strong>Diagnóstico gratuito:</strong> testamos bateria, carregamento, tela, teclado, trackpad, armazenamento e placa para encontrar a causa real do defeito.</li>
+        <li><strong>Orçamento sem compromisso:</strong> você sabe antes qual peça precisa de troca e o valor exato para o seu modelo de MacBook.</li>
+        <li><strong>Reparo no laboratório:</strong> troca do componente ou reparo de placa com microssoldagem, com ferramentas de precisão próprias para equipamentos Apple.</li>
+        <li><strong>Testes finais:</strong> inicialização, carregamento, tela, teclado, trackpad, áudio e conexões conferidos antes da entrega.</li>
+      </ol>
+      <h2>O conserto apaga meus arquivos e programas?</h2>
+      <p>A troca de tela, bateria, teclado ou trackpad não apaga, por si só, arquivos e programas, porque eles ficam no armazenamento da máquina. Em reparos de placa ou quando o MacBook não liga, o diagnóstico avalia a situação antes de qualquer intervenção — e manter backup em dia (Time Machine ou nuvem) é a proteção que vale para qualquer manutenção.</p>
+      <h2>Onde consertar MacBook em Curitiba?</h2>
+      <p>Leve o MacBook em uma de nossas duas unidades dentro do Mercado Goes: no Guaíra (Rua Maria Moscardi Fanini, 261) ou no Alto Boqueirão (R. Pastor Antônio Polito, 1805). O diagnóstico e o orçamento são 100% gratuitos e sem compromisso, todos os serviços têm garantia real de 90 dias e não é necessário agendamento. Ambas as unidades contam com estacionamento gratuito e segurança privada.</p>
+      <p>O valor exato depende do modelo do MacBook e da peça necessária, e é confirmado após o diagnóstico gratuito na loja. O pagamento pode ser feito em dinheiro, Pix ou parcelado nos principais cartões de crédito.</p>
+        `,
+    faqs: [
+      { q: "MacBook que não liga tem conserto?", a: "Na maioria dos casos, tem. As causas mais comuns são bateria, circuito de carregamento/conector, circuito de energia ou placa. O diagnóstico gratuito testa cada etapa e confirma qual componente precisa de reparo antes de qualquer troca." },
+      { q: "A base do MacBook levantou e o trackpad ficou duro: o que é?", a: "Geralmente é bateria estufada pressionando a carcaça e o trackpad por dentro. Não pressione a base de volta nem force o clique: traga para a troca da bateria o quanto antes para não danificar teclado, trackpad e carcaça." },
+      { q: "Tela do MacBook com linhas é defeito de tela ou de placa?", a: "Pode ser dos dois: display, cabo flex da tela ou saída de vídeo da placa. O teste com monitor externo e o diagnóstico na bancada separam uma causa da outra antes do orçamento." },
+      { q: "Caiu líquido no MacBook: o que fazer?", a: "Desligue o aparelho, não tente ligar nem carregar e não coloque no arroz. Traga para avaliação e limpeza/desoxidação o quanto antes — quanto mais rápido o atendimento, maiores as chances de recuperar a placa." },
+      { q: "Quanto custa consertar um MacBook?", a: "Depende do modelo e da peça necessária. Na SUNCELL, o diagnóstico e o orçamento são 100% gratuitos e sem compromisso, e todos os serviços têm garantia real de 90 dias." }
+    ]
+  },
+  {
+    slug: "celular-sem-sinal-sem-rede-curitiba",
+    titulo: "Celular Sem Sinal ou Sem Rede: Causas no Chip, na Antena e na Placa — Curitiba",
+    resumo: "O celular ficou sem sinal, sem rede ou só com chamadas de emergência? Entenda o que testar com chip e configurações, quando é antena ou placa e como a SUNCELL resolve em Curitiba.",
+    categoria: "Guia de Emergência",
+    data: "2027-01-01",
+    tempoLeitura: "6 min de leitura",
+    autor: "Equipe Técnica SUNCELL",
+    imagem: "/assets/blog/celular-sem-sinal-sem-rede-curitiba.svg",
+    tags: ["Sem Sinal", "Antena", "Placa", "Chip", "Curitiba"],
+    conteudoHtml: `
+      <h2>Celular sem sinal: é a operadora, o chip ou o aparelho?</h2>
+      <p>Ficar sem sinal é ficar sem tudo: sem ligações, sem internet móvel, sem Pix e sem aplicativos de mensagem fora do Wi-Fi. O aviso pode ser “sem serviço”, “somente chamadas de emergência” ou simplesmente as barrinhas de sinal zeradas — e a causa nem sempre é a operadora.</p>
+      <p>Chip danificado, configuração de rede, queda que soltou o conector da antena e defeito no circuito de sinal da placa produzem sintomas parecidos. Por isso, vale testar o que é simples primeiro — e, se o problema continuar, o diagnóstico de bancada separa defeito de antena de defeito de placa antes de trocar qualquer peça.</p>
+      <h2>O que testar antes de levar para a assistência</h2>
+      <ol>
+        <li><strong>Ative e desative o modo avião</strong> por alguns segundos e reinicie o aparelho: força uma nova busca de rede e descarta travamento momentâneo.</li>
+        <li><strong>Teste o seu chip em outro celular:</strong> se o chip também ficar sem sinal no outro aparelho, o problema é do chip ou da linha — a operadora resolve com a troca do chip.</li>
+        <li><strong>Teste outro chip no seu celular:</strong> se um chip que funciona em outro aparelho também ficar sem rede no seu, a suspeita passa para o aparelho.</li>
+        <li><strong>Confira as configurações de rede:</strong> seleção de rede em automático e tipo de rede preferencial compatível com o aparelho; após troca de aparelho ou restauração, esses ajustes podem ficar manuais.</li>
+        <li><strong>Observe o histórico:</strong> o sinal sumiu depois de uma queda, de molhar o aparelho ou de uma troca de tela/bateria? Essa informação direciona o diagnóstico para antena, conector ou placa.</li>
+      </ol>
+      <h2>Causas de hardware mais comuns</h2>
+      <ul>
+        <li><strong>Conector ou cabo da antena solto/danificado:</strong> quedas podem soltar o conector interno da antena; o sinal fica fraco, oscilando ou some de vez, mesmo com o chip funcionando.</li>
+        <li><strong>Leitor de chip com defeito:</strong> o aparelho não reconhece o chip, pede o chip repetidamente ou perde a rede ao movimentar o celular.</li>
+        <li><strong>Oxidação por umidade:</strong> suor, chuva ou vapor oxidam os contatos da antena e do leitor de chip, gerando sinal fraco e quedas intermitentes que pioram com o tempo.</li>
+        <li><strong>Defeito no circuito de sinal da placa:</strong> quando antena, conector e leitor estão íntegros, a causa pode estar no circuito de radiofrequência da placa — caso de reparo de placa com microssoldagem.</li>
+        <li><strong>Dano após outro reparo:</strong> antena mal reconectada em uma troca de tela ou de bateria anterior pode deixar o sinal fraco desde então; a revisão interna confirma.</li>
+      </ul>
+      <h2>Sinal fraco em um lugar só é defeito do celular?</h2>
+      <p>Nem sempre. Se o sinal some sempre no mesmo endereço e funciona bem em outros lugares, pode ser cobertura da operadora naquele ponto. O sinal é defeito provável do aparelho quando ele fica sem rede em vários lugares, enquanto outros celulares da mesma operadora funcionam normalmente ao lado dele.</p>
+      <h2>Como é o conserto na SUNCELL</h2>
+      <ol>
+        <li><strong>Diagnóstico gratuito:</strong> testamos chip e leitor, configurações de rede, conector e cabo da antena e, quando necessário, o circuito de sinal da placa com microscópio e multímetro.</li>
+        <li><strong>Orçamento sem compromisso:</strong> você aprova o serviço sabendo a causa e o valor exato para o seu modelo.</li>
+        <li><strong>Reparo direcionado:</strong> reconexão ou troca da antena/conector, limpeza de contatos oxidados ou reparo de placa, conforme o diagnóstico — sem trocar peça além do necessário.</li>
+        <li><strong>Testes finais:</strong> ligações, dados móveis, Wi-Fi e estabilidade do sinal conferidos antes da entrega.</li>
+      </ol>
+      <h2>Onde consertar celular sem sinal em Curitiba?</h2>
+      <p>Leve o aparelho em uma de nossas duas unidades dentro do Mercado Goes: no Guaíra (Rua Maria Moscardi Fanini, 261) ou no Alto Boqueirão (R. Pastor Antônio Polito, 1805). O diagnóstico e o orçamento são 100% gratuitos e sem compromisso, todos os serviços têm garantia real de 90 dias e não é necessário agendamento. Ambas as unidades contam com estacionamento gratuito e segurança privada.</p>
+      <p>O valor exato depende do modelo do aparelho e da causa do defeito, e é confirmado após o diagnóstico gratuito na loja. O pagamento pode ser feito em dinheiro, Pix ou parcelado nos principais cartões de crédito.</p>
+        `,
+    faqs: [
+      { q: "Celular sem sinal é problema do chip ou do aparelho?", a: "Teste o seu chip em outro celular e outro chip no seu: se o seu chip falha nos dois aparelhos, é chip ou linha (a operadora troca o chip); se outro chip funciona em outro aparelho mas não no seu, a suspeita é do aparelho — antena, leitor de chip ou placa." },
+      { q: "O sinal sumiu depois de uma queda: o que pode ser?", a: "A queda pode soltar ou danificar o conector interno da antena, deixando o sinal fraco, oscilando ou zerado. O diagnóstico abre o aparelho e confere antena e conectores antes de avaliar a placa." },
+      { q: "Celular só faz chamadas de emergência: tem conserto?", a: "Na maioria dos casos, tem. Depois de descartar chip, configurações de rede e cobertura da operadora, as causas prováveis são antena/conector, leitor de chip ou circuito de sinal da placa — todos avaliados no diagnóstico gratuito." },
+      { q: "Umidade pode deixar o celular sem rede?", a: "Pode. A oxidação nos contatos da antena e do leitor de chip gera sinal fraco e quedas intermitentes. A limpeza/desoxidação dos contatos é o primeiro passo avaliado na bancada." },
+      { q: "Quanto custa consertar o sinal do celular?", a: "Depende do modelo e de a causa ser antena, conector, leitor de chip ou placa. Na SUNCELL, o diagnóstico e o orçamento são 100% gratuitos e sem compromisso, e todos os serviços têm garantia real de 90 dias." }
+    ]
+  },
+  {
     slug: "conserto-apple-watch-curitiba",
     titulo: "Conserto de Apple Watch em Curitiba: Tela, Bateria e Coroa — Guia Completo",
     resumo: "O Apple Watch trincou, a bateria não dura ou a coroa travou? Entenda os reparos mais comuns, o que dá para consertar e como a SUNCELL resolve em Curitiba.",

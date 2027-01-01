@@ -1762,6 +1762,44 @@ Não há garantia de recuperação ou preservação de dados em todo defeito. Fa
 - [Assistência Técnica de Celulares e Notebooks para Empresas em Curitiba](https://www.suncellassistencia.com.br/hub/empresas): Assistência técnica de celulares e notebooks para empresas em Curitiba. Nota fiscal, faturamento e agilidade.
 
 ## Blog
+## Conserto de MacBook em Curitiba: Tela, Bateria, Teclado e Placa — Guia Completo
+https://www.suncellassistencia.com.br/blog/conserto-macbook-curitiba
+MacBook que não liga, bateria estufada, tela com linhas ou teclado falhando? Entenda os reparos mais comuns de MacBook, o que dá para consertar e como a SUNCELL resolve em Curitiba.
+MacBook que não liga tem conserto?
+Na maioria dos casos, tem. As causas mais comuns são bateria, circuito de carregamento/conector, circuito de energia ou placa. O diagnóstico gratuito testa cada etapa e confirma qual componente precisa de reparo antes de qualquer troca.
+
+A base do MacBook levantou e o trackpad ficou duro: o que é?
+Geralmente é bateria estufada pressionando a carcaça e o trackpad por dentro. Não pressione a base de volta nem force o clique: traga para a troca da bateria o quanto antes para não danificar teclado, trackpad e carcaça.
+
+Tela do MacBook com linhas é defeito de tela ou de placa?
+Pode ser dos dois: display, cabo flex da tela ou saída de vídeo da placa. O teste com monitor externo e o diagnóstico na bancada separam uma causa da outra antes do orçamento.
+
+Caiu líquido no MacBook: o que fazer?
+Desligue o aparelho, não tente ligar nem carregar e não coloque no arroz. Traga para avaliação e limpeza/desoxidação o quanto antes — quanto mais rápido o atendimento, maiores as chances de recuperar a placa.
+
+Quanto custa consertar um MacBook?
+Depende do modelo e da peça necessária. Na SUNCELL, o diagnóstico e o orçamento são 100% gratuitos e sem compromisso, e todos os serviços têm garantia real de 90 dias.
+
+## Celular Sem Sinal ou Sem Rede: Causas no Chip, na Antena e na Placa — Curitiba
+https://www.suncellassistencia.com.br/blog/celular-sem-sinal-sem-rede-curitiba
+O celular ficou sem sinal, sem rede ou só com chamadas de emergência? Entenda o que testar com chip e configurações, quando é antena ou placa e como a SUNCELL resolve em Curitiba.
+Celular sem sinal é problema do chip ou do aparelho?
+Teste o seu chip em outro celular e outro chip no seu: se o seu chip falha nos dois aparelhos, é chip ou linha (a operadora troca o chip); se outro chip funciona em outro aparelho mas não no seu, a suspeita é do aparelho — antena, leitor de chip ou placa.
+
+O sinal sumiu depois de uma queda: o que pode ser?
+A queda pode soltar ou danificar o conector interno da antena, deixando o sinal fraco, oscilando ou zerado. O diagnóstico abre o aparelho e confere antena e conectores antes de avaliar a placa.
+
+Celular só faz chamadas de emergência: tem conserto?
+Na maioria dos casos, tem. Depois de descartar chip, configurações de rede e cobertura da operadora, as causas prováveis são antena/conector, leitor de chip ou circuito de sinal da placa — todos avaliados no diagnóstico gratuito.
+
+Umidade pode deixar o celular sem rede?
+Pode. A oxidação nos contatos da antena e do leitor de chip gera sinal fraco e quedas intermitentes. A limpeza/desoxidação dos contatos é o primeiro passo avaliado na bancada.
+
+Quanto custa consertar o sinal do celular?
+Depende do modelo e de a causa ser antena, conector, leitor de chip ou placa. Na SUNCELL, o diagnóstico e o orçamento são 100% gratuitos e sem compromisso, e todos os serviços têm garantia real de 90 dias.
+
+- [Conserto de MacBook em Curitiba: Tela, Bateria, Teclado e Placa — Guia Completo](https://www.suncellassistencia.com.br/blog/conserto-macbook-curitiba): MacBook que não liga, bateria estufada, tela com linhas ou teclado falhando? Entenda os reparos mais comuns de MacBook, o que dá para consertar e como a SUNCELL resolve em Curitiba.
+- [Celular Sem Sinal ou Sem Rede: Causas no Chip, na Antena e na Placa — Curitiba](https://www.suncellassistencia.com.br/blog/celular-sem-sinal-sem-rede-curitiba): O celular ficou sem sinal, sem rede ou só com chamadas de emergência? Entenda o que testar com chip e configurações, quando é antena ou placa e como a SUNCELL resolve em Curitiba.
 ## Conserto de Apple Watch em Curitiba: Tela, Bateria e Coroa — Guia Completo
 https://www.suncellassistencia.com.br/blog/conserto-apple-watch-curitiba
 O Apple Watch trincou, a bateria não dura ou a coroa travou? Entenda os reparos mais comuns, o que dá para consertar e como a SUNCELL resolve em Curitiba.
